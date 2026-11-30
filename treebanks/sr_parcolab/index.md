@@ -22,7 +22,7 @@ Repository: [UD_Serbian-ParCoLab](https://github.com/UniversalDependencies/UD_Se
 Search this treebank on-line: [PML-TQ](https://lindat.mff.cuni.cz/services/pmltq/#!/treebank/udsr_parcolab219)<br />
 Download all treebanks: [UD 2.19](/#download)
 
-License: CC BY-SA 4.0
+License: CC BY-NC-SA 4.0
 
 Genre: fiction
 
