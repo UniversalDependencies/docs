@@ -31,8 +31,8 @@ This is an overview only. For more detailed discussion and examples, see the lis
 and [French features](feat/index.html).
 
 French uses all 17 universal POS categories:
-  - ([PART]()) is used only in **UD_French-ParTUT** for the negation particle *ne* (which is annotated `ADV` in other treebanks) [Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.17%2CUD_French-ParisStories%402.17%2CUD_French-ParTUT%402.17%2CUD_French-PUD%402.17%2CUD_French-Rhapsodie%402.17%2CUD_French-Sequoia%402.17%2CUD_French-FQB%402.17&request=pattern { X [form="ne"] }&clust1_key=X.upos)
-  - All French corpora only have five auxiliary verbs ([AUX]()) ([Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.17%2CUD_French-ParisStories%402.17%2CUD_French-ParTUT%402.17%2CUD_French-PUD%402.17%2CUD_French-Rhapsodie%402.17%2CUD_French-Sequoia%402.17%2CUD_French-FQB%402.17&request=pattern { X [upos=AUX] }&clust1_key=X.lemma))
+  - ([PART]()) is used only in **UD_French-ParTUT** for the negation particle *ne* (which is annotated `ADV` in other treebanks) [Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.19%2CUD_French-ParisStories%402.19%2CUD_French-ParTUT%402.19%2CUD_French-PUD%402.19%2CUD_French-Rhapsodie%402.19%2CUD_French-Sequoia%402.19%2CUD_French-FQB%402.19&request=pattern%20{%20X%20[form=%22ne%22]%20}&clust1_key=X.upos)
+  - All French corpora only have five auxiliary verbs ([AUX]()) ([Grew-match](https://universal.grew.fr/?corpus_list=UD_French-GSD%402.19%2CUD_French-ParisStories%402.19%2CUD_French-ParTUT%402.19%2CUD_French-PUD%402.19%2CUD_French-Rhapsodie%402.19%2CUD_French-Sequoia%402.19%2CUD_French-FQB%402.19&request=pattern%20{%20X%20[upos=AUX]%20}&clust1_key=X.lemma))
     - *être* (to be) is used as copula, as tense auxiliary and as passive auxiliary
     - *avoir* (to have) is used as tense auxiliary
     - *faire* (to make) and *refaire* (to make again) are used in causative constructions
