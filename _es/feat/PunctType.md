@@ -108,4 +108,11 @@ This value is used for exclamation marks.
 #### Examples:
 
 * _¡Hola!_
+
+### <a name="Slsh">`Slsh`</a>: slash or backslash
+
+#### Examples
+
+* _2000 Enero <b>/</b> Febrero_
+
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:00 CET -->
