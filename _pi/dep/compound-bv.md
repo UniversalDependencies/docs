@@ -22,4 +22,7 @@ nip- purisehi \n without men
 compound:bv(purisehi, nip-)
 compound:bv(men, without)
 ~~~
+
+We still mark the heads as `NOUN`s (or whatever they are) rather than changing them to `ADJ`.
+
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:30 CET -->

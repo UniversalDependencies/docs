@@ -19,13 +19,16 @@ Pāli is an Indo-Aryan language, widely studied as the scriptural and liturgical
 
 While we strip out punctuation in our `# text` rows, we do recommend using any punctuation in your source to help segment into sentences.  In the Pāli Text Society and Mahāsaṅgīti editions, you should generally use both semicolons (`;`) and periods (`.`) to split sentences.  However, be aware that Pāli verses may sometimes use semicolons to mark *pāda* "line" boundaries which are not semantic, and many times they separate sentences with commas as well. So, unfortunately, you must always segment sentences by syntax rather than relying on your chosen edition's punctuation.
 
+Prefer small, syntactically valid sentences over run-ons wherever grammatically possible.
+
 ## Tokenization and Word Segmentation
 
 * Words are generally delimited by spaces.
 * Compounds are split and sandhi undone as it is the custom in Sanskritic linguistics.
-* Compounds receive multiword token ranges (e.g. `10-12`) and should get the appropriate [compound]() relation subtype. Only proper Pāli compounds get MWTs. We treat attached particles (like "-ti" and "-pi") as sandhi and not as a MWT. Note that we don't use the `Compound=Yes` feature and rely on the MWT and `compound` deprel to mark compound words.
+* Compounds receive multiword token (MWT) ranges (e.g. `10-12`) and should get the appropriate [compound]() relation subtype. Only proper Pāli compounds get MWTs. We treat attached particles (like "-ti" and "-pi") as sandhi and not as a MWT. Note that we don't use the `Compound=Yes` feature and rely on the MWT and `compound` deprel to mark compound words.
 * Sandhi should be marked with a `SpaceAfter=No` in the earlier token's `MISC` and do not get a range id.
 * Multitoken words (e.g. words with spaces inside them) are generally not used. Parts of a multitoken name (e.g. "Saccaka Nigaṇṭhāputta") should get the [flat:name]() dependency relation.
+* The `FORM`s of compound words should preserve the surface form of the MWT, even though UD doesn't enforce it. We can rely on the `LEMMA` to demonstrate the normalized form, as non-final words in compounds don't inflect in Pāli.
 
 ## Morphology
 
@@ -99,7 +102,7 @@ Forms of the verb *atthi* (*amhi*, *atthu*, *santi*, etc), get the lemma `atthi`
 
 Lemmas are always lowercase, even for proper nouns.
 
-Substantives and adjectives should get the stem ("in comps") form as their lemma. For example, *itthiyo* has the lemma `itthi`, *bhikkhave* gets the lemma `bhikkhu`, *rasso* the lemma `rassa`, *rāja* the lemma `rājan`, *bhagavato* `bhagavant`, *agārisu* `agārin`, etc.
+Substantives and adjectives should get the stem form as their lemma. For example, *bhikkhave* gets the lemma `bhikkhu`, *rasso* the lemma `rassa`, *rāja* the lemma `rājan`, *itthiyā* `itthī`, *bhagavato* `bhagavant`, *ceto* `cetas`, *agārisu* `agārin`, etc.
 
 For personal pronouns, collapse the cases down to the nominative. For example, *amhākaṃ* gets *mayaṃ* and *te* gets *tvaṃ*. Keep first and second, singular and plural separate.
 
@@ -119,6 +122,9 @@ For other pronouns and `DET`s with more straightforward stems, simply use the st
 ### Features
 
 Some forms in Pāli are ambiguous. For example, a feminine noun of the `-ā` class with a `-āya` suffix might be Singular Instrumental, Ablative, Genitive, Dative, or Locative! When `Case` can be inferred from context, feel free to mark only the semantically correct case.  If multiple parses are reasonable in a given context, list the plausible values in alphabetical order, separated by commas (e.g. if you have an *-āya* noun, and all but instrumental are reasonable parses, mark it `Case=Abl,Dat,Gen,Loc|Gender=Fem|Number=Sing`, though such cases should be exceedingly rare).
+
+Non-final members of compounds don't get any features apart from numbers (e.g. *ekanavuti*, "ninety one") which get `NumType`, pronouns (e.g. *aññamaññaṃ*, "one-another") which need a `PronType`, *na* which gets `Polarity=Neg`, and participles, which keep their verbal features (`Tense`, `VerbForm`, and `Voice`).
+Declined, non-final compound members like *manasi* ("in mind") in *manasikāra* (lit. "making-in-mind", "observing") indicate that this is lexicalized (etymological) and not a true compound and thus shouldn't get a multiword token at all.
 
 #### Nouns
 
@@ -146,8 +152,11 @@ Infinitives in Pāli end in *-tuṃ*. They are noted with `VerbForm=Inf` and are
 
 Participles in Pāli are `VERB`s with the following `FEATS`: 
 * `VerbForm=Part`
-* `Voice=Act` or `Voice=Pass` as appropriate
+* `Voice=Pass` (e.g. *abhisambuddho*, "fully awakened") or `Voice=Act` (e.g. *bhuttavantaṃ*, "has eaten") as morphologically appropriate.
 * Full nominal agreement features (`Case`, `Gender`, `Number`)
+
+We follow the indological tradition of calling verbal adjectives in *-ta* / *-na* "past passive participles" (ppp). All such past passive participles (*nisinna*, "sat"; *ṭhita*, "stood", etc) are `Voice=Pass` regardless of their semantics.
+Adjectives in *-tāvī* / *-tavant* such as *vusitavā* ("has lived") or *bhuttāvī* ("has eaten") are the true `Voice=Act` past participles.
 
 ##### Injunctives
 
@@ -157,6 +166,8 @@ We do not use the Sanskrit jussive (`Mood=Jus`).
 ## Syntax
 
 Since all the participles have `VERB` as their `UPOS`, they cannot be used as `amod`. They are either `acl` if they modify a noun or `advcl` if they modify a verb or a clause. 
+
+Relative clauses with *ya-* take `acl:relcl`.
 
 We have two subtypes of the `obl` relation:
 * [obl:agent]()
