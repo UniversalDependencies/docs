@@ -16,6 +16,7 @@ A multiword expression should meet all of the following requirements to qualify 
 
 * It behaves syntactically as one word.
 * If it were one word, its part of speech would be one of [ADV](), [ADP](), [SCONJ](), [CCONJ]().
+  Accordingly, the incoming relation to the whole expression is typically one of [advmod](), [case](), [mark](), [cc]().
   * The part of speech of the whole expression is annotated at its first word using the [ExtPos]() feature.
 * Internal structure of the expression does not fit regular syntactic patterns of the language.
 
