@@ -102,7 +102,7 @@ Forms of the verb *atthi* (*amhi*, *atthu*, *santi*, etc), get the lemma `atthi`
 
 Lemmas are always lowercase, even for proper nouns.
 
-Substantives and adjectives should get the stem form as their lemma. For example, *bhikkhave* gets the lemma `bhikkhu`, *rasso* the lemma `rassa`, *rāja* the lemma `rājan`, *itthiyā* `itthī`, *bhagavato* `bhagavant`, *ceto* `cetas`, *agārisu* `agārin`, etc.
+Substantives and adjectives should get the stem form as their lemma. For example, *bhikkhave* gets the lemma `bhikkhu`, *rasso* the lemma `rassa`, *rāja* the lemma `rājan`, *itthiyā* `itthī`, *bhaginī* `bhagin`, *bhagavato* `bhagavant`, *ceto* `cetas`, *agārisu* `agārin`, etc.
 
 For personal pronouns, collapse the cases down to the nominative. For example, *amhākaṃ* gets *mayaṃ* and *te* gets *tvaṃ*. Keep first and second, singular and plural separate.
 
@@ -123,7 +123,7 @@ For other pronouns and `DET`s with more straightforward stems, simply use the st
 
 Some forms in Pāli are ambiguous. For example, a feminine noun of the `-ā` class with a `-āya` suffix might be Singular Instrumental, Ablative, Genitive, Dative, or Locative! When `Case` can be inferred from context, feel free to mark only the semantically correct case.  If multiple parses are reasonable in a given context, list the plausible values in alphabetical order, separated by commas (e.g. if you have an *-āya* noun, and all but instrumental are reasonable parses, mark it `Case=Abl,Dat,Gen,Loc|Gender=Fem|Number=Sing`, though such cases should be exceedingly rare).
 
-Non-final members of compounds don't get any features apart from numbers (e.g. *ekanavuti*, "ninety one") which get `NumType`, pronouns (e.g. *aññamaññaṃ*, "one-another") which need a `PronType`, *na* which gets `Polarity=Neg`, and participles, which keep their verbal features (`Tense`, `VerbForm`, and `Voice`).
+Non-final members of compounds don't get any features apart from numbers (e.g. *ekanavuti*, "ninety one") which get `NumType`, pronouns (e.g. *aññamaññaṃ*, "one-another") which need a `PronType` (and `Person` for e.g. *mamaṅkārā*="my-making"), *na* which gets `Polarity=Neg`, and participles, which keep their verbal features (`Tense`, `VerbForm`, and `Voice`).
 Declined, non-final compound members like *manasi* ("in mind") in *manasikāra* (lit. "making-in-mind", "observing") indicate that this is lexicalized (etymological) and not a true compound and thus shouldn't get a multiword token at all.
 
 #### Nouns
@@ -134,11 +134,11 @@ We use `Case=Dat` for the "possessive dative" construction: _**Tassa** tayo putt
 
 #### Verbs
 
+See [the Voice page](feat/Voice.html) for details on how to annotate Voice features of Pāli verbs.
+
 ##### Finite Verbs
 
-Finite verbs should have the `VerbForm=Fin` along with `Mood`, `Tense`, `Person`, `Number`, and `Voice`.
-
-UD Pāli supports the custom, double causative (`Voice=CauCau`) voice. See [Voice](feat/Voice.html) for details.
+Finite verbs have the `VerbForm=Fin` along with `Mood`, `Tense`, `Person`, `Number`, and [`Voice`](feat/Voice.html#fins).
 
 ##### Absolutives
 
@@ -152,11 +152,9 @@ Infinitives in Pāli end in *-tuṃ*. They are noted with `VerbForm=Inf` and are
 
 Participles in Pāli are `VERB`s with the following `FEATS`: 
 * `VerbForm=Part`
-* `Voice=Pass` (e.g. *abhisambuddho*, "fully awakened") or `Voice=Act` (e.g. *bhuttavantaṃ*, "has eaten") as morphologically appropriate.
 * Full nominal agreement features (`Case`, `Gender`, `Number`)
+* [Voice](feat/Voice.html#parts)
 
-We follow the indological tradition of calling verbal adjectives in *-ta* / *-na* "past passive participles" (ppp). All such past passive participles (*nisinna*, "sat"; *ṭhita*, "stood", etc) are `Voice=Pass` regardless of their semantics.
-Adjectives in *-tāvī* / *-tavant* such as *vusitavā* ("has lived") or *bhuttāvī* ("has eaten") are the true `Voice=Act` past participles.
 
 ##### Injunctives
 
