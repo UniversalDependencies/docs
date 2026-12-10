@@ -10,7 +10,7 @@ udver: '2'
 
 * Words are generally delimited by whitespace or punctuation.
 * According to typographical rules, many punctuation marks are attached to a neighboring word. We always tokenize them as separate tokens (words); this holds even for abbreviations such as *թու.* “year” (two tokens).
-* Words, containing internal punctuation (e.g. question, exclamation, emphasis and Middle Armenian abbreviation marks, contracted forms with an apostrophe), as in *ինչո՞ւ = ինչու + ՞* “why?”, *'ւ = ու/եւ*, *թ' = թէ* are treated as multi-word tokens and segmented to individual syntactic words. For more details, see [tokenization](tokenization.html).
+* Words, containing internal punctuation (e.g. question, exclamation, emphasis and Middle Armenian abbreviation marks, contracted forms with an apostrophe), as in *ընդո՞ր = ընդոր + ՞* “where to? which way?”, *'ւ = ու/եւ*, *ա՟ծ = ած + ՟* are treated as multi-word tokens and segmented to individual syntactic words. For more details, see [tokenization](tokenization.html).
 
 ## Morphology
 
