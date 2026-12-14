@@ -170,10 +170,10 @@ aa
 <tr>
   <td align="middle"><b>Oblique</b></td>
   <td align="middle" style="background-color:bisque">ي-<br/>-i</td>
-  <td align="middle" style="background-color:lightgreen">یو / -و-<br/>-o / -yo</td>
+  <td align="middle" style="background-color:lightgreen">و / -یو-<br/>-yo / -o</td>
   <td/>
   <td align="middle" style="background-color:lightgray">ې-<br/>-e</td>
-  <td align="middle" style="background-color:lightgreen">یو / -و-<br/>-o / -yo</td>
+  <td align="middle" style="background-color:lightgreen">و / -یو-<br/>-yo / -o</td>
 </tr>
 </table>
 
@@ -206,10 +206,10 @@ aa
 <tr>
   <td align="middle"><b>Oblique</b></td>
   <td align="middle" style="background-color:bisque">ي-<br/>-í</td>
-  <td align="middle" style="background-color:lightgreen">یو / -و-<br/>-ó / -ë́yo</td>
+  <td align="middle" style="background-color:lightgreen">و / -یو-<br/>-ë́yo / -ó</td>
   <td/>
   <td align="middle" style="background-color:lightgray">ۍ-<br/>-ë́y</td>
-  <td align="middle" style="background-color:lightgreen">یو / -و-<br/>-ó / -ë́yo</td>
+  <td align="middle" style="background-color:lightgreen">و / -یو-<br/>-ë́yo / -ó</td>
 </tr>
 </table>
 
@@ -234,7 +234,7 @@ aa
 <tr>
   <td align="middle"><b>Oblique</b></td>
   <td align="middle" style="background-color:bisque">ۍ-<br/>-ë́y</td>
-  <td align="middle" style="background-color:lightgreen">یو / -و-<br/>-ó / -ë́yo</td>
+  <td align="middle" style="background-color:lightgreen">و / -یو-<br/>-ë́yo / -ó</td>
 </tr>
 </table>
 
