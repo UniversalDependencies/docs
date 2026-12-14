@@ -32,7 +32,7 @@ udver: '2'
   <td align="middle" style="background-color:lightgray">-<br/>-</td>
   <td align="middle" style="background-color:lightgray">-<br/>-</td>
   <td/>
-  <td align="middle" style="background-color:lightgray">ه-<br/>-a</td>
+  <td align="middle" style="background-color:lightgray">ه- | -<br/>-a | -</td>
   <td align="middle" style="background-color:bisque">ې-<br/>-e</td>
 </tr>
 <tr>
@@ -46,6 +46,7 @@ udver: '2'
 </table>
 
 * F-NOUN: ښځه _x̌ë́ża_, ښځې _x̌ë́że_, ښځو _x̌ë́żo_ “woman”
+* F-NOUN: میاشت _myấšt_, میاشتې _myấšte_, میاشتو _myấšto_ “month”
 * M-ADJ: تور _tor_, تورو _tóro_ “black”
 * F-ADJ: توره _tóra_, تورې _tóre_, تورو _tóro_ “black”
 
@@ -103,13 +104,13 @@ NOTES
 **Feminine without stem change**
 
 * F-NOUN: کوټه _koṭá_, کوټې _koṭé_, کوټو _koṭó_ “room”
-* F-ADJ: اوږدې _uǧdá_, اوږده _uǧdé_, اوږدو _uǧdó_ “long”
+* F-ADJ: اوږده _uǧdá_, اوږدې _uǧdé_, اوږدو _uǧdó_ “long”
 * F-ADJ: سره _sra_, سرې _sre_, سرو _sro_ “red”
 * F-ADJ: ړنده _ṛandá_, ړندې _ṛandé_, ړندو _ṛandó_ “blind”
 
 ### Type 2 (plural suffix) 
 
-#### Type 2.1 (without inserted glide)
+#### Type 2.1 (ending in consonant)
 
 <table class="typeindex" border="1">
 <tr>
@@ -123,22 +124,48 @@ NOTES
 </tr>
 <tr>
   <td align="middle"><b>Direct</b></td>
-  <td align="middle" style="background-color:lightgray">- | ۀ- <br/>- | -ë́</td>
+  <td align="middle" style="background-color:lightgray">-<br/>-</td>
   <td align="middle" style="background-color:yellow">ونه | -ان-<br/>-ấn | -úna</td>
 </tr>
 <tr>
   <td align="middle"><b>Oblique</b></td>
-  <td align="middle" style="background-color:lightgray">- | ۀ- <br/>- | -ë́</td>
+  <td align="middle" style="background-color:lightgray">-<br/>-</td>
   <td align="middle" style="background-color:lightgreen">ونو | -انو-<br/>-ấno | -úno</td>
 </tr>
 </table>
 
 * M-NOUN: هلک _halë́k_, هلکان _halëkấn_, هلکانو _halëkấno_ “boy”
 * M-NOUN: کور _kor_, کورونه _korúna_, کورونو _korúno_ “house”
+
+
+#### Type 2.2 (ending in -ë)
+
+<table class="typeindex" border="1">
+<tr>
+  <td/>
+  <td align="middle" colspan="2" style="background-color:lightblue"><b>M</b></td>
+</tr>
+<tr>
+  <td/>
+  <td align="middle" style="background-color:lightblue"><b>SG</b></td>
+  <td align="middle" style="background-color:lightblue"><b>PL</b></td>
+</tr>
+<tr>
+  <td align="middle"><b>Direct</b></td>
+  <td align="middle" style="background-color:lightgray">ۀ- <br/>-ë́</td>
+  <td align="middle" style="background-color:yellow">ونه | -ان-<br/>-ấn | -úna</td>
+</tr>
+<tr>
+  <td align="middle"><b>Oblique</b></td>
+  <td align="middle" style="background-color:lightgray">ۀ- <br/>-ë́</td>
+  <td align="middle" style="background-color:lightgreen">ونو | -انو-<br/>-ấno | -úno</td>
+</tr>
+</table>
+
 * M-NOUN: لېوۀ _lewë́_, لېوان _lewấn_, لېوانو _lewấno_ “wolf”
 * M-NOUN: زرۀ _zrë_, زرونه _zrúna_, زرونو _zrúno_ “heart”
 
-#### Type 2.2 (with inserted glide)
+#### Type 2.3 (ending in another vowel)
 
 <table class="typeindex" border="1">
 <tr>
@@ -316,3 +343,53 @@ NOTES
 
 * ADJ: طبي _tibí_ (طبيو _tibë́yo/tibyó_ / طبو _tibó_) “medical”
 * ADJ: غوره _ġwë́ra_ (غورو _ġwë́ro_) “excellent”
+
+## Other cases formation
+
+### Vocative singular
+
+Masculine nominals ending in a consonant (types 1.1, 1.2, 2.1, 3.1 and 3.2)
+take an unstressed ه- -a in the vocative case (with small change in the ending of types 3.1 and 3.2).
+
+* type 1.1 M-ADJ: توره _tóra_
+* type 1.2 M-ADJ: اوږده _úǧda_ (not _uǧdá_ as in feminine, the -a is unstressed) !!!
+* type 1.2 M-NOUN: غله _ġla_ (not *_ġála_, the vowel is lost as in oblique) !!!
+* type 1.2 M-ADJ: سره _sra_
+* type 1.2 M-NOUN: شپونه _špúna_
+* type 1.2 M-ADJ: ړونده _ṛúnda_ (not _ṛandá_ as in feminine, the vowel stays the same as in direct) !!!
+* type 2.1 M-NOUN: هلنه _halë́ka_
+* type 2.1 M-NOUN: کوره _kóra_
+* type 3.1 M-NOUN: ملګریه _malgë́rya_
+* type 3.1 M-ADJ: نویه _në́wya_
+* type 3.2 M-NOUN: سړیه _saṛë́ya_
+* type 3.2 M-ADJ: کوچنیه _kučnë́ya_
+
+Irregular feminine nouns describing kinship take an unstressed ې- -e in the vocative case.
+
+Vocative of all other nominals is identical with the oblique case.
+
+
+### Ablative singular
+
+Masculine adjectives of type 1.1 and masculine nouns of type 2.1 
+take an unstressed ه- -a in the ablative case.
+The form is then identical with the vocative case.
+
+Ablative of all other nominals is identical with the oblique case.
+
+* type 1.1 M-ADJ: توره _tóra_
+* type 2.1 M-NOUN: هلنه _halë́ka_
+* type 2.1 M-NOUN: کوره _kóra_
+
+
+### Locative singular
+
+Locative of feminine nominals of types 1.1 and 1.2 is identical with the direct case.
+
+Locative of all other nominals is identical with the oblique case.
+
+
+### Plural
+
+The form of the locative, ablative and vocative case in plural is always identical with the oblique plural.
+
