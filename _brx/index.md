@@ -22,7 +22,7 @@ Bodo (also Boro; ISO 639-3 `brx`) is a Sino-Tibetan language of the Bodo-Garo gr
 ### Lemmas
 
 * The lemma is the bare dictionary form of the same word class, spelled as the main entry of the Bodo lexicon. Variant and non-standard spellings keep their form but take the main-entry spelling as lemma.
-* Inflectional suffixes go into features: नायबायना "did (you) see?" → lemma नाइ "see", `Mood=Int|Tense=Past|VerbForm=Fin`.
+* Inflectional suffixes go into features: नायबायना "did (you) see?" → lemma नाय "see", `Mood=Int|Tense=Past|VerbForm=Fin`.
 * A suffix that changes the word class makes a new lemma. For example, adverbs in -ऐ (मोजाङै "well") and adjectives in -थावना are their own lemmas.
 * Serial-verb (V2) and modal derivational suffixes (-फै, -हर, -लां, -जेन, -थार, -सार and others) are taken off the lemma. They get no feature, with three exceptions: -बाव and -फिन "again" give `Aspect=Iter`, productive causative -हो gives `Voice=Cau`, and verbal -थाव "might" gives `Mood=Pot`. Verbs where such a suffix is lexicalised with its own meaning (खुंजेन "begin", जागायजेन "inaugurate", फैफिन "come back") keep it in the lemma.
 * Misspelled words keep their form, take the intended word as lemma, and get `Typo=Yes`.
