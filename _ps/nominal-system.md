@@ -33,14 +33,14 @@ udver: '2'
   <td align="middle" style="background-color:lightgray">-<br/>-</td>
   <td/>
   <td align="middle" style="background-color:lightgray">ه-<br/>-a</td>
-  <td align="middle" style="background-color:orange">ې-<br/>-e</td>
+  <td align="middle" style="background-color:bisque">ې-<br/>-e</td>
 </tr>
 <tr>
   <td align="middle"><b>Oblique</b></td>
   <td align="middle" style="background-color:lightgray">-<br/>-</td>
   <td align="middle" style="background-color:lightgreen">و-<br/>-o</td>
   <td/>
-  <td align="middle" style="background-color:orange">ې-<br/>-e</td>
+  <td align="middle" style="background-color:bisque">ې-<br/>-e</td>
   <td align="middle" style="background-color:lightgreen">و-<br/>-o</td>
 </tr>
 </table>
@@ -65,17 +65,17 @@ udver: '2'
 <tr>
   <td align="middle"><b>Direct</b></td>
   <td align="middle" style="background-color:lightgray">-<br/>-</td>
-  <td align="middle" style="background-color:orange">ۀ-<br/>-ë́</td>
+  <td align="middle" style="background-color:bisque">ۀ-<br/>-ë́</td>
   <td/>
   <td align="middle" style="background-color:lightgray">ه-<br/>-á</td>
-  <td align="middle" style="background-color:orange">ې-<br/>-é</td>
+  <td align="middle" style="background-color:bisque">ې-<br/>-é</td>
 </tr>
 <tr>
   <td align="middle"><b>Oblique</b></td>
-  <td align="middle" style="background-color:orange">ۀ-<br/>-ë́</td>
+  <td align="middle" style="background-color:bisque">ۀ-<br/>-ë́</td>
   <td align="middle" style="background-color:lightgreen">و-<br/>-ó</td>
   <td/>
-  <td align="middle" style="background-color:orange">ې-<br/>-é</td>
+  <td align="middle" style="background-color:bisque">ې-<br/>-é</td>
   <td align="middle" style="background-color:lightgreen">و-<br/>-ó</td>
 </tr>
 </table>
@@ -162,14 +162,14 @@ aa
 <tr>
   <td align="middle"><b>Direct</b></td>
   <td align="middle" style="background-color:lightgray">ی-<br/>-ay</td>
-  <td align="middle" style="background-color:orange">ي-<br/>-i</td>
+  <td align="middle" style="background-color:bisque">ي-<br/>-i</td>
   <td/>
   <td align="middle" style="background-color:lightgray">ې-<br/>-e</td>
   <td align="middle" style="background-color:lightgray">ې-<br/>-e</td>
 </tr>
 <tr>
   <td align="middle"><b>Oblique</b></td>
-  <td align="middle" style="background-color:orange">ي-<br/>-i</td>
+  <td align="middle" style="background-color:bisque">ي-<br/>-i</td>
   <td align="middle" style="background-color:lightgreen">یو-<br/>-yo</td>
   <td/>
   <td align="middle" style="background-color:lightgray">ې-<br/>-e</td>
@@ -198,14 +198,14 @@ aa
 <tr>
   <td align="middle"><b>Direct</b></td>
   <td align="middle" style="background-color:lightgray">ی-<br/>-áy</td>
-  <td align="middle" style="background-color:orange">ي-<br/>-í</td>
+  <td align="middle" style="background-color:bisque">ي-<br/>-í</td>
   <td/>
   <td align="middle" style="background-color:lightgray">ۍ-<br/>-ë́y</td>
   <td align="middle" style="background-color:lightgray">ۍ-<br/>-ë́y</td>
 </tr>
 <tr>
   <td align="middle"><b>Oblique</b></td>
-  <td align="middle" style="background-color:orange">ي-<br/>-í</td>
+  <td align="middle" style="background-color:bisque">ي-<br/>-í</td>
   <td align="middle" style="background-color:lightgreen">یو-<br/>-ë́yo</td>
   <td/>
   <td align="middle" style="background-color:lightgray">ۍ-<br/>-ë́y</td>
@@ -229,11 +229,11 @@ aa
 <tr>
   <td align="middle"><b>Direct</b></td>
   <td align="middle" style="background-color:lightgray">ي-<br/>-í</td>
-  <td align="middle" style="background-color:orange">ۍ-<br/>-ë́y</td>
+  <td align="middle" style="background-color:bisque">ۍ-<br/>-ë́y</td>
 </tr>
 <tr>
   <td align="middle"><b>Oblique</b></td>
-  <td align="middle" style="background-color:orange">ۍ-<br/>-ë́y</td>
+  <td align="middle" style="background-color:bisque">ۍ-<br/>-ë́y</td>
   <td align="middle" style="background-color:lightgreen">یو-<br/>-ë́yo</td>
 </tr>
 </table>
@@ -252,10 +252,10 @@ aa
 <tr>
   <td align="middle"><b>Direct</b></td>
   <td align="middle" style="background-color:lightgray">ي-<br/>-í</td>
-  <td align="middle" style="background-color:lightgreen">ي-<br/>-í</td>
+  <td align="middle" style="background-color:lightgray">ي-<br/>-í</td>
   <td/>
   <td align="middle" style="background-color:lightgray">ه-<br/>-a</td>
-  <td align="middle" style="background-color:lightgreen">ه-<br/>-a</td>
+  <td align="middle" style="background-color:lightgray">ه-<br/>-a</td>
 </tr>
 <tr>
   <td align="middle"><b>Oblique</b></td>
