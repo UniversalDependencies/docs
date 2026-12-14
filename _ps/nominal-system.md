@@ -8,9 +8,9 @@ udver: '2'
 
 ## Declension types
 
-### Type 1
+### Type 1 (plain endings)
 
-#### Type 1.1
+#### Type 1.1 (stress on stem)
 
 <table class="typeindex" border="1">
 <tr>
@@ -45,7 +45,13 @@ udver: '2'
 </tr>
 </table>
 
-#### Type 1.2
+* F-NOUN: ښځه _x̌ë́ża_, ښځې _x̌ë́że_, ښځو _x̌ë́żo_ “woman”
+* M-ADJ: تور _tor_, تورو _tóro_ “black”
+* F-ADJ: توره _tóra_, تورې _tóre_, تورو _tóro_ “black”
+
+NOTES
+
+#### Type 1.2 (stress on ending)
 
 <table class="typeindex" border="1">
 <tr>
@@ -80,7 +86,30 @@ udver: '2'
 </tr>
 </table>
 
-#### Type 1.3
+**Masculine without stem change**
+
+* M-ADJ: اوږد _uǧd_, اوږدۀ _uǧdë́_, اوږدو _uǧdó_ “long”
+
+**Masculine loosing stem vowel**
+
+* M-NOUN: غل _ġal_, غلۀ _ġlë_, غلو _ġlo_ “thief”
+* M-ADJ: سور _sur_, سرۀ _srë_, سرو _sro_ “red”
+
+**Masculine changing stem vowel**
+
+* M-NOUN: شپون _špun_, شپانۀ _špânë́_, شپنو _španó_ “shepherd”
+* M-ADJ: ړوند _ṛund_, ړاندۀ _ṛândë́_, ړندو _ṛandó_ “blind”
+
+**Feminine without stem change**
+
+* F-NOUN: کوټه _koṭá_, کوټې _koṭé_, کوټو _koṭó_ “room”
+* F-ADJ: اوږدې _uǧdá_, اوږده _uǧdé_, اوږدو _uǧdó_ “long”
+* F-ADJ: سره _sra_, سرې _sre_, سرو _sro_ “red”
+* F-ADJ: ړنده _ṛandá_, ړندې _ṛandé_, ړندو _ṛandó_ “blind”
+
+### Type 2 (plural suffix) 
+
+#### Type 2.1 (without inserted glide)
 
 <table class="typeindex" border="1">
 <tr>
@@ -104,7 +133,12 @@ udver: '2'
 </tr>
 </table>
 
-aa
+* M-NOUN: هلک _halë́k_, هلکان _halëkấn_, هلکانو _halëkấno_ “boy”
+* M-NOUN: کور _kor_, کورونه _korúna_, کورونو _korúno_ “house”
+* M-NOUN: لېوۀ _lewë́_, لېوان _lewấn_, لېوانو _lewấno_ “wolf”
+* M-NOUN: زرۀ _zrë_, زرونه _zrúna_, زرونو _zrúno_ “heart”
+
+#### Type 2.2 (with inserted glide)
 
 <table class="typeindex" border="1">
 <tr>
@@ -139,10 +173,11 @@ aa
 </tr>
 </table>
 
-### Type 2
 
 
-#### Type 2.1
+### Type 3 ("-y" endings)
+
+#### Type 3.1 (stress on stem)
 
 <table class="typeindex" border="1">
 <tr>
@@ -164,21 +199,26 @@ aa
   <td align="middle" style="background-color:lightgray">ی-<br/>-ay</td>
   <td align="middle" style="background-color:bisque">ي-<br/>-i</td>
   <td/>
-  <td align="middle" style="background-color:lightgray">ې-<br/>-e</td>
-  <td align="middle" style="background-color:lightgray">ې-<br/>-e</td>
+  <td align="middle" style="background-color:lightgray">ې-<br/>-e / -ye</td>
+  <td align="middle" style="background-color:lightgray">ې-<br/>-e / -ye</td>
 </tr>
 <tr>
   <td align="middle"><b>Oblique</b></td>
   <td align="middle" style="background-color:bisque">ي-<br/>-i</td>
   <td align="middle" style="background-color:lightgreen">و / -یو-<br/>-yo / -o</td>
   <td/>
-  <td align="middle" style="background-color:lightgray">ې-<br/>-e</td>
+  <td align="middle" style="background-color:lightgray">ې-<br/>-e / -ye</td>
   <td align="middle" style="background-color:lightgreen">و / -یو-<br/>-yo / -o</td>
 </tr>
 </table>
 
+* M-NOUN: ملګری _malgë́ray_, ملګري _malgë́ri_, ملګریو _malgë́ryo_ / ملګرو _malgë́ro_ “(male) friend”
+* F-NOUN: ملګرې _malgë́re / malgë́rye_, ملګریو _malgë́ryo_ / ملګرو _malgë́ro_ “(female) friend”
+* M-ADJ: نوی _në́way_, نوي _në́wi_, نویو _në́wyo_ / کوو _në́wo_ “new”
+* F-ADJ: نوې _në́we / në́wye_, نویو _në́wyo_ / کوو _në́wo_ “new”
 
-#### Type 2.2
+
+#### Type 3.2 (stress on ending)
 
 <table class="typeindex" border="1">
 <tr>
@@ -214,7 +254,12 @@ aa
 </table>
 
 
-#### Type 2.3
+* M-NOUN: سړی _saṛáy_, سړي _saṛí_, سړیو _saṛë́yo_ / سړرو _saṛó_ “man”
+* F-NOUN: څوکۍ _cawkë́y_, څوکیو _cawkë́yo_ / څوکو _cawkó_ “chair”
+* M-ADJ: کوچنی _kučnáy_, کوچني _kuční_, کوچنیو _kučnë́yo_ / کوچنو _kučnó_ “little”
+* F-ADJ: کوچنۍ _kučnë́y_, کوچنیو _kučnë́yo_ / کوچنو _kučnó_ “little”
+
+#### Type 3.3 ("i"-type)
 
 <table class="typeindex" border="1">
 <tr>
@@ -238,7 +283,9 @@ aa
 </tr>
 </table>
 
-### Type 3
+* F-NOUN: دوستي _dostí_, دوستۍ _dostë́y_, دوستیو _dostë́yo_ / دوستو _dostó_ “friendship”
+
+### Type 4 (undeclinable)
 
 <table class="typeindex" border="1">
 <tr>
@@ -260,10 +307,12 @@ aa
 <tr>
   <td align="middle"><b>Oblique</b></td>
   <td align="middle" style="background-color:lightgray">ي-<br/>-í</td>
-  <td align="middle" style="background-color:lightgreen">یو / -ي-<br/>-í / -ë́yo</td>
+  <td align="middle" style="background-color:lightgreen">و / -یو / -ي-<br/>-í / -ë́yo/-yo / -o</td>
   <td/>
   <td align="middle" style="background-color:lightgray">ه-<br/>-a</td>
   <td align="middle" style="background-color:lightgreen">و / -ه-<br/>-a / -o</td>
 </tr>
 </table>
 
+* ADJ: طبي _tibí_ (طبيو _tibë́yo/tibyó_ / طبو _tibó_) “medical”
+* ADJ: غوره _ġwë́ra_ (غورو _ġwë́ro_) “excellent”
