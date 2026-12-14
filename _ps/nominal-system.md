@@ -12,6 +12,12 @@ udver: '2'
 
 #### Type 1.1 (stress on stem)
 
+* main type for masculine adjectives and feminine nouns (ending ه- _-a_) and adjectives
+* no masculine nouns
+* some female nouns lack the ending ه- _-a_ in the direct case, remaining with zero ending (thus ending in a consonant)
+* masculine adjectives take an unstressed ه- _-a_ for the vocative and ablative case
+* locative of feminine nominals is identical with the direct case
+
 <table class="typeindex" border="1">
 <tr>
   <td/>
@@ -50,9 +56,14 @@ udver: '2'
 * M-ADJ: تور _tor_, تورو _tóro_ “black”
 * F-ADJ: توره _tóra_, تورې _tóre_, تورو _tóro_ “black”
 
-NOTES
-
 #### Type 1.2 (stress on ending)
+
+* most of masculine nominals undergo a vowel change in the stem
+  * some does not undergo a vowel change
+  * some lose the stem vowel
+  * some change the stem vowel to -ا- -â- in the O-SG and D-PL and to -a- in O-PL
+* no feminine nominals undergo a vowel change
+  * the stem form of feminine adjectives corresponds to the masculine form in O-PL (with -a-)
 
 <table class="typeindex" border="1">
 <tr>
@@ -110,6 +121,12 @@ NOTES
 
 ### Type 2 (plural suffix) 
 
+* only nouns (typically masculine)
+* main type for masculine nouns
+* the plural suffix ونه- -úna is used for inanimate masculine nouns
+* the plural suffix ان- -ấn is typically used for animate masaculine nouns
+* short form of the plural !!!
+
 #### Type 2.1 (ending in consonant)
 
 <table class="typeindex" border="1">
@@ -163,9 +180,16 @@ NOTES
 </table>
 
 * M-NOUN: لېوۀ _lewë́_, لېوان _lewấn_, لېوانو _lewấno_ “wolf”
-* M-NOUN: زرۀ _zrë_, زرونه _zrúna_, زرونو _zrúno_ “heart”
+* M-NOUN: زړۀ _zṛë_, زړونه _zṛúna_, زړونو _zṛúno_ “heart”
 
 #### Type 2.3 (ending in another vowel)
+
+* nouns ending with plural suffix, ending in D-SG in a vowel other than ۀ- -ë
+* ending ان- -ấn used for masculine nouns (even inanimate)
+* endings وې- -we or انې- -ấne used for feminine nouns
+* an auxiliary consonant is inserted before the ending ان- -ấn / انې- -ấne (not وې- -we)
+  * consonant -ګ- -g- if the noun ends in و- -ú, و- -ó, ا- -ấ
+  * consonant -ي- -y- if the noun ends in ي- -í, ې- -é
 
 <table class="typeindex" border="1">
 <tr>
@@ -200,7 +224,7 @@ NOTES
 </tr>
 </table>
 
-
+* !!!
 
 ### Type 3 ("-y" endings)
 
@@ -288,6 +312,9 @@ NOTES
 
 #### Type 3.3 ("i"-type)
 
+* only for abstract feminine nouns
+* similar to feminine nouns of type 3.2, but with the ending ي- -í in D-SG instead of ۍ- -ë́y
+
 <table class="typeindex" border="1">
 <tr>
   <td/>
@@ -312,7 +339,9 @@ NOTES
 
 * F-NOUN: دوستي _dostí_, دوستۍ _dostë́y_, دوستیو _dostë́yo_ / دوستو _dostó_ “friendship”
 
-### Type 4 (undeclinable)
+### Type 4 (undeclinable) !!!
+
+* adjectives
 
 <table class="typeindex" border="1">
 <tr>
@@ -343,6 +372,8 @@ NOTES
 
 * ADJ: طبي _tibí_ (طبيو _tibë́yo/tibyó_ / طبو _tibó_) “medical”
 * ADJ: غوره _ġwë́ra_ (غورو _ġwë́ro_) “excellent”
+
+### Irregular nouns !!!
 
 ## Other cases formation
 
