@@ -12,7 +12,7 @@ udver: '2'
 
 #### Type 1.1
 
-<table border="1">
+<table class="typeindex" border="1">
 <tr>
   <td/>
   <td align="middle" colspan="2" style="background-color:lightblue"><b>M</b></td>
@@ -47,7 +47,7 @@ udver: '2'
 
 #### Type 1.2
 
-<table border="1">
+<table class="typeindex" border="1">
 <tr>
   <td/>
   <td align="middle" colspan="2" style="background-color:lightblue"><b>M</b></td>
@@ -82,7 +82,7 @@ udver: '2'
 
 #### Type 1.3
 
-<table border="1">
+<table class="typeindex" border="1">
 <tr>
   <td/>
   <td align="middle" colspan="2" style="background-color:lightblue"><b>M</b></td>
@@ -104,8 +104,9 @@ udver: '2'
 </tr>
 </table>
 
+aa
 
-<table border="1">
+<table class="typeindex" border="1">
 <tr>
   <td/>
   <td align="middle" colspan="2" style="background-color:lightblue"><b>M</b></td>
@@ -143,7 +144,7 @@ udver: '2'
 
 #### Type 2.1
 
-<table border="1">
+<table class="typeindex" border="1">
 <tr>
   <td/>
   <td align="middle" colspan="2" style="background-color:lightblue"><b>M</b></td>
@@ -179,7 +180,7 @@ udver: '2'
 
 #### Type 2.2
 
-<table border="1">
+<table class="typeindex" border="1">
 <tr>
   <td/>
   <td align="middle" colspan="2" style="background-color:lightblue"><b>M</b></td>
@@ -215,7 +216,7 @@ udver: '2'
 
 #### Type 2.3
 
-<table border="1">
+<table class="typeindex" border="1">
 <tr>
   <td/>
   <td align="middle" colspan="2" style="background-color:pink"><b>F</b></td>
@@ -239,7 +240,7 @@ udver: '2'
 
 ### Type 3
 
-<table border="1">
+<table class="typeindex" border="1">
 <tr>
   <td/>
   <td align="middle"><b>SG</b></td>
