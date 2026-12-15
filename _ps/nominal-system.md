@@ -262,10 +262,10 @@ udver: '2'
 </tr>
 </table>
 
-* M-NOUN: ملګری _malgë́ray_, ملګري _malgë́ri_, ملګریو _malgë́ryo_ / ملګرو _malgë́ro_ “(male) friend”
-* F-NOUN: ملګرې _malgë́re / malgë́rye_, ملګریو _malgë́ryo_ / ملګرو _malgë́ro_ “(female) friend”
-* M-ADJ: نوی _në́way_, نوي _në́wi_, نویو _në́wyo_ / کوو _në́wo_ “new”
-* F-ADJ: نوې _në́we / në́wye_, نویو _në́wyo_ / کوو _në́wo_ “new”
+* M-NOUN: <span style="background-color: lightgray">ملګری _malgë́ray_</span>, <span style="background-color: bisque">ملګري _malgë́ri_</span>, <span style="background-color: lightgreen">ملګریو _malgë́ryo_ / ملګرو _malgë́ro_</span> “(male) friend”
+* F-NOUN: <span style="background-color: lightgray">ملګرې _malgë́re / malgë́rye_</span>, <span style="background-color: lightgreen">ملګریو _malgë́ryo_ / ملګرو _malgë́ro_</span> “(female) friend”
+* M-ADJ: <span style="background-color: lightgray">نوی _në́way_</span>, <span style="background-color: bisque">نوي _në́wi_</span>, <span style="background-color: lightgreen">نویو _në́wyo_ / کوو _në́wo_</span> “new”
+* F-ADJ: <span style="background-color: lightgray">نوې _në́we / në́wye_</span>, <span style="background-color: lightgreen">نویو _në́wyo_ / کوو _në́wo_</span> “new”
 
 
 #### Type 3.2 (stress on ending)
@@ -304,10 +304,10 @@ udver: '2'
 </table>
 
 
-* M-NOUN: سړی _saṛáy_, سړي _saṛí_, سړیو _saṛë́yo_ / سړرو _saṛó_ “man”
-* F-NOUN: څوکۍ _cawkë́y_, څوکیو _cawkë́yo_ / څوکو _cawkó_ “chair”
-* M-ADJ: کوچنی _kučnáy_, کوچني _kuční_, کوچنیو _kučnë́yo_ / کوچنو _kučnó_ “little”
-* F-ADJ: کوچنۍ _kučnë́y_, کوچنیو _kučnë́yo_ / کوچنو _kučnó_ “little”
+* M-NOUN: <span style="background-color: lightgray">سړی _saṛáy_</span>, <span style="background-color: bisque">سړي _saṛí_</span>, <span style="background-color: lightgreen">سړیو _saṛë́yo_ / سړرو _saṛó_</span> “man”
+* F-NOUN: <span style="background-color: lightgray">څوکۍ _cawkë́y_</span>, <span style="background-color: lightgreen">څوکیو _cawkë́yo_ / څوکو _cawkó_</span> “chair”
+* M-ADJ: <span style="background-color: lightgray">کوچنی _kučnáy_</span>, <span style="background-color: bisque">کوچني _kuční_</span>, <span style="background-color: lightgreen">کوچنیو _kučnë́yo_ / کوچنو _kučnó_</span> “little”
+* F-ADJ: <span style="background-color: lightgray">کوچنۍ _kučnë́y_</span>, <span style="background-color: lightgreen">کوچنیو _kučnë́yo_ / کوچنو _kučnó_</span> “little”
 
 #### Type 3.3 ("i"-type)
 
