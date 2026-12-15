@@ -59,7 +59,7 @@ udver: '2'
 #### Type 1.2 (stress on ending)
 
 * most of masculine nominals undergo a vowel change in the stem
-  * some does not undergo a vowel change
+  * some do not undergo a vowel change
   * some lose the stem vowel
   * some change the stem vowel to -ا- -â- in the O-SG and D-PL and to -a- in O-PL
 * no feminine nominals undergo a vowel change
@@ -151,8 +151,8 @@ udver: '2'
 </tr>
 </table>
 
-* M-NOUN: هلک _halë́k_, هلکان _halëkấn_, هلکانو _halëkấno_ “boy”
-* M-NOUN: کور _kor_, کورونه _korúna_, کورونو _korúno_ “house”
+* M-NOUN: <span style="background-color: lightgray">هلک _halë́k_</span>, <span style="background-color: yellow">هلکان _halëkấn_</span>, <span style="background-color: lightgreen">هلکانو _halëkấno_</span> “boy”
+* M-NOUN: <span style="background-color: lightgray">کور _kor_</span>, <span style="background-color: yellow">کورونه _korúna_</span>, <span style="background-color: lightgreen">کورونو _korúno_</span> “house”
 
 
 #### Type 2.2 (ending in vowel -ë)
@@ -179,8 +179,8 @@ udver: '2'
 </tr>
 </table>
 
-* M-NOUN: لېوۀ _lewë́_, لېوان _lewấn_, لېوانو _lewấno_ “wolf”
-* M-NOUN: زړۀ _zṛë_, زړونه _zṛúna_, زړونو _zṛúno_ “heart”
+* M-NOUN: <span style="background-color: lightgray">لېوۀ _lewë́_</span>, <span style="background-color: yellow">لېوان _lewấn_</span>, <span style="background-color: lightgreen">لېوانو _lewấno_</span> “wolf”
+* M-NOUN: <span style="background-color: lightgray">زړۀ _zṛë_</span>, <span style="background-color: yellow">زړونه _zṛúna_</span>, <span style="background-color: lightgreen">زړونو _zṛúno_</span> “heart”
 
 #### Type 2.3 (ending in other vowel than -ë)
 
