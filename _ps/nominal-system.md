@@ -336,7 +336,7 @@ udver: '2'
 </tr>
 </table>
 
-* F-NOUN: دوستي _dostí_, دوستۍ _dostë́y_, دوستیو _dostë́yo_ / دوستو _dostó_ “friendship”
+* F-NOUN: <span style="background-color: lightgray">دوستي _dostí_</span>, <span style="background-color: bisque">دوستۍ _dostë́y_</span>, <span style="background-color: lightgreen">دوستیو _dostë́yo_ / دوستو _dostó_</span> “friendship”
 
 ### Type 4 (undeclinable) !!!
 
