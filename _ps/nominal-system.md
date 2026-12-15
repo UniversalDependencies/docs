@@ -100,31 +100,31 @@ udver: '2'
 
 **Masculine without stem change**
 
-* M-ADJ: اوږد _uǧd_, اوږدۀ _uǧdë́_, اوږدو _uǧdó_ “long”
+* M-ADJ: <span style="background-color: lightgray">اوږد _uǧd_</span>, <span style="background-color: bisque">اوږدۀ _uǧdë́_</span>, <span style="background-color: lightgreen">اوږدو _uǧdó_</span> “long”
 
 **Masculine loosing stem vowel**
 
-* M-NOUN: غل _ġal_, غلۀ _ġlë_, غلو _ġlo_ “thief”
-* M-ADJ: سور _sur_, سرۀ _srë_, سرو _sro_ “red”
+* M-NOUN: <span style="background-color: lightgray">غل _ġal_</span>, <span style="background-color: bisque">غلۀ _ġlë_</span>, <span style="background-color: lightgreen">غلو _ġlo_</span> “thief”
+* M-ADJ: <span style="background-color: lightgray">سور _sur_</span>, <span style="background-color: bisque">سرۀ _srë_</span>, <span style="background-color: lightgreen">سرو _sro_</span> “red”
 
 **Masculine changing stem vowel**
 
-* M-NOUN: شپون _špun_, شپانۀ _špânë́_, شپنو _španó_ “shepherd”
-* M-ADJ: ړوند _ṛund_, ړاندۀ _ṛândë́_, ړندو _ṛandó_ “blind”
+* M-NOUN: <span style="background-color: lightgray">شپون _špun_</span>, <span style="background-color: bisque">شپانۀ _špânë́_</span>, <span style="background-color: lightgreen">شپنو _španó_</span> “shepherd”
+* M-ADJ: <span style="background-color: lightgray">ړوند _ṛund_</span>, <span style="background-color: bisque">ړاندۀ _ṛândë́_</span>, <span style="background-color: lightgreen">ړندو _ṛandó_</span> “blind”
 
 **Feminine without stem change**
 
-* F-NOUN: کوټه _koṭá_, کوټې _koṭé_, کوټو _koṭó_ “room”
-* F-ADJ: اوږده _uǧdá_, اوږدې _uǧdé_, اوږدو _uǧdó_ “long”
-* F-ADJ: سره _sra_, سرې _sre_, سرو _sro_ “red”
-* F-ADJ: ړنده _ṛandá_, ړندې _ṛandé_, ړندو _ṛandó_ “blind”
+* F-NOUN: <span style="background-color: lightgray">کوټه _koṭá_</span>, <span style="background-color: bisque">کوټې _koṭé_</span>, <span style="background-color: lightgreen">کوټو _koṭó_</span> “room”
+* F-ADJ: <span style="background-color: lightgray">اوږده _uǧdá_</span>, <span style="background-color: bisque">اوږدې _uǧdé_</span>, <span style="background-color: lightgreen">اوږدو _uǧdó_</span> “long”
+* F-ADJ: <span style="background-color: lightgray">سره _sra_</span>, <span style="background-color: bisque">سرې _sre_</span>, <span style="background-color: lightgreen">سرو _sro_</span> “red”
+* F-ADJ: <span style="background-color: lightgray">ړنده _ṛandá_</span>, <span style="background-color: bisque">ړندې _ṛandé_</span>, <span style="background-color: lightgreen">ړندو _ṛandó_</span> “blind”
 
 ### Type 2 (plural suffix) 
 
 * only nouns (typically masculine)
 * main type for masculine nouns
 * the plural suffix ونه- -úna is used for inanimate masculine nouns
-* the plural suffix ان- -ấn is typically used for animate masaculine nouns
+* the plural suffix ان- -ấn is typically used for animate masculine nouns
 * short form of the plural !!!
 
 #### Type 2.1 (ending in consonant)
@@ -155,7 +155,7 @@ udver: '2'
 * M-NOUN: کور _kor_, کورونه _korúna_, کورونو _korúno_ “house”
 
 
-#### Type 2.2 (ending in -ë)
+#### Type 2.2 (ending in vowel -ë)
 
 <table class="typeindex" border="1">
 <tr>
@@ -182,9 +182,8 @@ udver: '2'
 * M-NOUN: لېوۀ _lewë́_, لېوان _lewấn_, لېوانو _lewấno_ “wolf”
 * M-NOUN: زړۀ _zṛë_, زړونه _zṛúna_, زړونو _zṛúno_ “heart”
 
-#### Type 2.3 (ending in another vowel)
+#### Type 2.3 (ending in other vowel than -ë)
 
-* nouns ending with plural suffix, ending in D-SG in a vowel other than ۀ- -ë
 * ending ان- -ấn used for masculine nouns (even inanimate)
 * endings وې- -we or انې- -ấne used for feminine nouns
 * an auxiliary consonant is inserted before the ending ان- -ấn / انې- -ấne (not وې- -we)
