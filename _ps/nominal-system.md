@@ -51,10 +51,10 @@ udver: '2'
 </tr>
 </table>
 
-* F-NOUN: <span style="background-color: lightgray">ښځه _x̌ë́ża_</span>, ښځې _x̌ë́że_, ښځو _x̌ë́żo_ “woman”
-* F-NOUN: میاشت _myấšt_, میاشتې _myấšte_, میاشتو _myấšto_ “month”
-* M-ADJ: تور _tor_, تورو _tóro_ “black”
-* F-ADJ: توره _tóra_, تورې _tóre_, تورو _tóro_ “black”
+* F-NOUN: <span style="background-color: lightgray">ښځه _x̌ë́ża_</span>, <span style="background-color: bisque">ښځې _x̌ë́że_</span>, <span style="background-color: lightgreen">ښځو _x̌ë́żo_</span> “woman”
+* F-NOUN: <span style="background-color: lightgray">میاشت _myấšt_</span>, <span style="background-color: bisque">میاشتې _myấšte_</span>, <span style="background-color: lightgreen">میاشتو _myấšto_</span> “month”
+* M-ADJ: <span style="background-color: lightgray">تور _tor_</span>, <span style="background-color: lightgreen">تورو _tóro_</span> “black”
+* F-ADJ: <span style="background-color: lightgray">توره _tóra_</span>, <span style="background-color: bisque">تورې _tóre_</span>, <span style="background-color: lightgreen">تورو _tóro_</span> “black”
 
 #### Type 1.2 (stress on ending)
 
