@@ -12,10 +12,10 @@ udver: '2'
 
 #### Type 1.1 (stress on stem)
 
-* main type for masculine adjectives and feminine nouns (ending ه- _-a_) and adjectives
+* main type for masculine adjectives and feminine nouns and adjectives
 * no masculine nouns
-* some female nouns lack the ending ه- _-a_ in the direct case, remaining with zero ending (thus ending in a consonant)
-* masculine adjectives take an unstressed ه- _-a_ for the vocative and ablative case
+* some female nouns lack the ending ه- _-a_ in the direct case, having a zero ending
+* masculine adjectives take an unstressed ه- _-a_ for the vocative and ablative case (see below)
 * locative of feminine nominals is identical with the direct case
 
 <table class="typeindex" border="1">
@@ -51,7 +51,7 @@ udver: '2'
 </tr>
 </table>
 
-* F-NOUN: ښځه _x̌ë́ża_, ښځې _x̌ë́że_, ښځو _x̌ë́żo_ “woman”
+* F-NOUN: <span style="background-color: lightgray">ښځه _x̌ë́ża_</span>, ښځې _x̌ë́że_, ښځو _x̌ë́żo_ “woman”
 * F-NOUN: میاشت _myấšt_, میاشتې _myấšte_, میاشتو _myấšto_ “month”
 * M-ADJ: تور _tor_, تورو _tóro_ “black”
 * F-ADJ: توره _tóra_, تورې _tóre_, تورو _tóro_ “black”
