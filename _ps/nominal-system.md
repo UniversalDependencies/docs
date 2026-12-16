@@ -211,7 +211,7 @@ udver: '2'
   <td align="middle" style="background-color:yellow">ګان | *-یان-* <br/>*-yấn | *-gấn</td>
   <td/>
   <td align="middle" style="background-color:lightgray">*<br/>*</td>
-  <td align="middle" style="background-color:yellow">یانې | *-یانې / *-وې-*<br/>*-we  /  *-yấne | *-gấne</td>
+  <td align="middle" style="background-color:yellow">ګانې | *-یانې / *-وې-*<br/>*-we  /  *-yấne | *-gấne</td>
 </tr>
 <tr>
   <td align="middle"><b>Oblique</b></td>
@@ -219,7 +219,7 @@ udver: '2'
   <td align="middle" style="background-color:lightgreen">ګانو | *-یانو-* <br/>*-yấno | *-gấno</td>
   <td/>
   <td align="middle" style="background-color:lightgray">*<br/>*</td>
-  <td align="middle" style="background-color:lightgreen">یانو | *-یانو / *-وو-*<br/>*-wo  /  *-yấno | *-gấno</td>
+  <td align="middle" style="background-color:lightgreen">ګانو | *-یانو / *-وو-*<br/>*-wo  /  *-yấno | *-gấno</td>
 </tr>
 </table>
 
