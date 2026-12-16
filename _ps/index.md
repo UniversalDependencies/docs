@@ -17,6 +17,8 @@ For the principles of transliteration of Pashto used in UD see the [Transliterat
 
 ## Morphology
 
+* In addition to descriptions of individual tags and features, this documentation includes overviews of Pashto [nominal](nominal-system.html) and [verbal](verbal-system.html) systems.
+
 ### Lemmatization
 
 * Direct (nominative) singular masculine (if applicable) form is used as lemma for nominals.
@@ -34,10 +36,11 @@ For the principles of transliteration of Pashto used in UD see the [Transliterat
   * verb کېدل _kedë́l_ “to become”, used for passive voice or potential forms
   * verb کول _kawë́l_ “to do”, used for longer potential forms
   * word بۀ _bë_, used for future tense, habitual past forms and in conditional sentences
-  * word ونۀ _wënë́_ joining a perfective prefix (in affirmative forms connected to the verb) with a negation particle, this may hold also for some other prefixes.
-* Modal verbs, such as غوښتل _ġox̌të́l_ “to want to”, are tagged as [VERB]() (besides that, some modal meanings are expressed using modal particles or using the mentioned potential verb forms). Light verbs are tagged also as VERB, with the nominal part depending on them with `compound:lvc` relation.
-* Pronouns that depend on nouns and behave similarly like their attributes (some of them even agree with the nouns in number, case and gender) are tagged as [DET](); possessive pronouns are mostly treated this way. Pronouns used individually (often as arguments of a verb) are tagged as [PRON](). This includes e.g. relative or non-possessive personal pronouns. Various interrogative, demonstrative or indefinite pronouns can be tagged both ways depending on the situation. Enclitic weak pronouns, used as unstressed core arguments or as alternative possessive pronouns, are always tagged as PRON, even when marking possession, because they do not have the attributive relation to the noun, e.g. they follow the noun, while all other pronouns tagged as DET precede it. Directional pronouns, merged with several prepositions, are separated from them with a PRON tag.
-* The deverbal forms like infinitive or participles (sometimes behaving like verbal noun and verbal adjectives) are usually tagged as VERB. Only nouns and adjectives originally derived from infinitives or participles, but now perceived clearly as nouns and adjectives, are tagged as [NOUN]() and [ADJ]().
+  * prefix -و _wë-_, which is always separated forming a multi-word token, used to express perfective aspect and or subjunctive mood
+* Modal verbs, such as غوښتل _ġox̌të́l_ “to want to”, are tagged as [VERB]() (besides that, some modal meanings are expressed using modal particles or using the mentioned potential verb forms).
+* Light verbs are tagged also as VERB, with the nominal part depending on them with `compound:lvc` relation.
+* Pronouns that depend on nouns and behave similarly like their attributes (some of them even agree with the nouns in number, case and gender) are tagged as [DET](). Pronouns used individually (often as arguments of a verb) are tagged as [PRON](). Various interrogative, demonstrative or indefinite pronouns can be tagged both ways depending on the situation. Enclitic weak pronouns and special directional pronouns occurring as prefixes, but separated forming a multi-word token, ,  are always tagged as PRON.
+* The deverbal forms like infinitive or participles (sometimes behaving like verbal noun and verbal adjectives) are usually tagged as VERB. Only nouns and adjectives originally derived from infinitives or participles, but now perceived clearly as nouns and adjectives, are tagged as [NOUN]() and [ADJ](). <!-- !!! -->
 * Adjectives and adverbs derived from adjectives have often the same form. Their tagging as [ADJ]() or [ADV]() depends on the context.
 
 ### Features
