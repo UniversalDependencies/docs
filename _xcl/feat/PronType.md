@@ -12,6 +12,7 @@ udver: '2'
   <td><a href="#Dem">Dem</a></td>
   <td><a href="#Ind">Ind</a></td>
   <td><a href="#Int">Int</a></td>
+  <td><a href="#Poss">Poss</a></td>
   <td><a href="#Prs">Prs</a></td>
   <td><a href="#Rcp">Rcp</a></td>
   <td><a href="#Rel">Rel</a></td>
@@ -67,6 +68,17 @@ Personal pronouns can be further subdivided into personal proper, possessive and
 * Personal: ես/_es_ “I”
 * Possessive: իմ/_im_ “my”
 * Reflexive: իւր/_iwr_ “oneself”
+
+
+### Possessive pronouns in diglossic contexts
+
+To account for the diglossic situation reflected in Middle Armenian texts, Classical Armenian possessive pronouns occurring in the Middle Armenian treebank are treated as a separate subclass of pronouns with their own declensional paradigm, distinct from that of personal pronouns proper. Unlike in CAVaL, where possessive pronouns are annotated with `PronType=Prs` and `Poss=Yes`, these pronouns are annotated with `PronType=Poss` in the Middle Armenian treebank. In the following Middle Armenian example, the possessive pronoun _քոց_/_kʻocʻ_ “your” is annotated with `Case=Dat` `Number=Plur`and `PronType=Poss`, as it agrees in case and number with the noun _որդւոց_/_ordwocʻ_ “sons”, which functions as an indirect object.
+
+#### Examples
+
+* _Քեզ տաց զձիդ ի զբաւսանս և որդւոց <b>քոց</b>։_/_Kʼez tacʼ zjid i zbawsans ew ordwocʼ <b>kʼocʼ</b>._ “I gave you the horse for pleasure riding, and to your sons as well.”
+
+This distinction is introduced specifically to account for Classical Armenian forms occurring in diglossic Middle Armenian texts and does not imply any changes to the existing annotation practices in CAVaL.
 
 ### <a name="Rcp">`Rcp`</a>: reciprocal pronoun
 
