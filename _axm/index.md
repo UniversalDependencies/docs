@@ -96,7 +96,9 @@ This is an overview only. For more detailed discussion and examples, see the lis
   * The value `Style=Arch` is used for archaic forms that belong to an older grammatical pattern but occur in Middle Armenian texts.
   * The following universal features are not used in Middle Armenian: [Gender](), [Evident]().
 
-Note that for forms retaining [Classical Armenian](https://github.com/UniversalDependencies/docs/blob/pages-source/_xcl/index.md) forms, we specify the language code **xcl** and apply its morphological annotation conventions, which may differ from those used for Middle Armenian.
+Note that Middle Armenian written texts reflect a historical diglossic situation involving Classical Armenian and Middle Armenian. For the annotation of distinctly Classical Armenian elements occurring in these texts, we follow the annotation conventions
+established for the [Classical Armenian-CAVaL](https://universaldependencies.org/treebanks/xcl_caval/index.html) treebank. Such elements are additionally marked with the language code **xcl** using the feature `Lang=xcl`.
+
 Note also that in prepositional constructions inherited from Classical Armenian, the case of nouns, numerals, and adjectives is annotated according to their morphological form rather than the semantic function of the preposition.
 
 ## Syntax
