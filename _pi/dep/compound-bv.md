@@ -23,6 +23,9 @@ compound:bv(purisehi, nip-)
 compound:bv(men, without)
 ~~~
 
-We still mark the heads as `NOUN`s (or whatever they are) rather than changing them to `ADJ`.
+We still mark these heads as `NOUN`s rather than changing them to `ADJ`
+because we let the `compound:bv` deprel mark that these prefixes shift them to the adjectival interpretation.
+
+Note that compounds like *aḍḍhateḷasāni* ("with-a-half-as-the-thirteenth") get marked as `compound:tp` because its head is already an `ADJ`.
 
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:30 CET -->

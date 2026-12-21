@@ -71,8 +71,34 @@ The following particles get the `PART` `UPOS`:
   * When used as "apparently" it should also get the `discourse` relation.
   * Note that "*kira*" is not a particle but a `VERB` if it is the imperative 2nd sg or the reflexive aorist 1st sg of *kirati*.
 
+#### Numbers
 
+*aḍḍha-* is a `NOUN` in numerical compounds with ordinal `ADJ` heads and *sahassa* / *sata* are considered `NOUN`s when the counted substantive either prefixes them (e.g. *jātisahassaṃ*, "a thousand births") or is a genitive complement (e.g. *accharānaṃ satāni*, "hundreds of nymphs").
 
+For an example combining both, "1250 monks" in Pāli is typically worded as "*aḍḍhateḷasāni bhikkhusatāni*," lit. "monk-hundreds with a half thirteenth".
+This would be analyzed as two MWTs as follows:
+
+~~~ sdparse
+aḍḍha-/NOUN teḷasāni/ADJ[NumType=Ord] bhikkhu-/NOUN satāni/NOUN[NumType=Card] \n half thirteenth monk hundreds
+
+compound:tp(teḷasāni, aḍḍha-)
+amod(satāni, teḷasāni)
+compound:tp(satāni, bhikkhu-)
+compound:tp(thirteenth, half)
+amod(hundreds, thirteenth)
+compound:tp(hundreds, monk)
+~~~
+
+When used attributively, *sahassa* / *sata* are `NUM`s as you'd expect:
+
+~~~ sdparse
+pañca-/NUM satā/NUM bhikkhū/NOUN \n five hundred monks
+
+compound:dg(satā, pañca-)
+nummod(bhikkhū, satā)
+compound:dg(hundred, five)
+nummod(monks, hundred)
+~~~
 
 ### Lemmatization
 
