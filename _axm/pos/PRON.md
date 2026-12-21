@@ -20,7 +20,6 @@ Note that Middle Armenian possessive pronouns have a distinct inflectional parad
 ### Examples
 
 - personal pronouns: _ես_/_es_ “I”, _դու_/_dow_ “you”, _ինք_/_ink’_ “he/she/it”, _մեք_/_mek’_ “we”, _դուք_/_dowk’_ “you”, _իրենք_/_irenk’_ “they”
-- possessive pronouns: _իմ_/_im_ “my”, _քո_/_ko_ “your”, _իւր (իր)_/_iwr (ir)_ “his/her/its”, _մեր_/_mer_ “our”, _ձեր_/_jer_ “your”, _իրենց (իրանց, իւրեանց, իւրենց)_/_irenc’ (iranc’, iwreanc’,  iwrenc’)_ “their”
 - demonstrative pronouns: _սա_/_sa_ “this”, _դա_/_da_ “that”, _նա_/_na_ “that”, _սոքա_/_soka_ “these”, _դոքա_/_doka_ “those”, _նոքա_/_noka_ “those”, _այս_/_ays_ “this”, _այսոք_/_aysok_’ “these”, _այդոք_/_aydok’_ “those”, _այնոք_/_aynok’_ “those”, _իսա_/_isa_ “this”, _իտա (իդա)_/_ita (ida)_ “that”, _ինա_/_ina_ “that”
 -	reciprocal pronouns:  _իրաց_/_irac’_ “one another, each other”, _միմեանց (միմենց)_/_mimeanc’ (mimenc’)_ “one another, each other”
 - interrogative pronouns: _ո՞վ_/_ov_ “who?”, _զի՞նչ_/_zinč_ “what?”
