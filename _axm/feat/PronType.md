@@ -14,7 +14,6 @@ udver: '2'
   <td><a href="#Ind">Ind</a></td>
   <td><a href="#Int">Int</a></td>
   <td><a href="#Neg">Neg</a></td>
-  <td><a href="#Poss">Poss</a></td>
   <td><a href="#Prs">Prs</a></td>
   <td><a href="#Rcp">Rcp</a></td>
   <td><a href="#Rel">Rel</a></td>
@@ -25,32 +24,17 @@ udver: '2'
 This feature typically applies to [pronouns](PRON),
 [determiners](DET) and pronominal [adverbs](ADV).
 
-### <a name="Prs">`Prs`</a>: personal pronoun
+### <a name="Prs">`Prs`</a>: personal or possessive pronoun and determiner
 
-See also the [Poss]() feature that distinguishes personal pronouns from possessives. Note that `Prs` also includes emphatic personal/possessive pronouns (e.g. _իրեն / իր_, see also the [Reflex]() feature).
+See also the [Poss]() feature that distinguishes personal pronouns from possessives. Note that `Prs` also includes reflexive personal/possessive pronouns (e.g. _իւր_/_iwr_, _իր_/_ir_, see also the [Reflex]() feature).
 
 #### Examples
 
-* _ես_/_es_ “I”, _դու_/_dow_ “you”, _ինք_/_ink’_ “he/she”, _մեք_/_mek’_ “we”, _դուք_/_dowk’_ “you” (pl.), _իրենք_/_irenk’_ “they”
+* _ես_/_es_ “I”, _դու_/_dow_ “you”, _ինք_/_ink’_ “he/she”, _մեք_/_mek’_ “we”, _դուք_/_dowk’_ “you” (pl.), _իրենք (իւրենք)_/_irenk’ (iwrenq)_ “they”
+* _իմ_/_im_ “my”, _քո(յ)_/_kʼo(y)_ “your”, _իւր_/_iwr_ “his/her/its”, _մեր_/_mer_ “our”, _ձեր_/_jer_ “your”, _իրենց (իրանց, իւրեանց, իւրենց)_/_irenc’ (iranc’, iwreanc’,  iwrenc’)_ “their”
 * _ինձ (ինձի, ինձիկ)_/_inj (inji, injik)_ “me”, _քեզ (քեզի, քեզիկ, քէ)_/_k’ez (k’ezi, k’ezik, k’ē)_ “you”, _իրեն_/_iren_ “him/her”, _մեզ (մեզի, մեզիկ)_/_mez (mezi, mezik)_ “us”, _ձեզ_/_jez_ “you”, _իրենց (իւրեանց, իւրենց)_/_irenc’ (iwreanc’, iwrenc’)_ “them”
 
 
-### <a name="Poss">`Poss`</a>: possessive pronoun and determiner
-
-In Middle Armenian, possessive pronouns have a separate nominal declension paradigm based on the genitive forms of personal pronouns. We therefore distinguish possessive pronouns from possessive determiners.
-
-#### Examples
-
-<b>Possessive personal determiners:</b>
-*  _իմ_/_im_ “my”, _քո_/_ko_ “your”, _իւր (իր)_/_iwr (ir)_ “his/her/its”, _մեր_/_mer_ “our”, _ձեր_/_jer_ “your”, _իրենց (իրանց, իւրեանց, իւրենց)_/_irenc’ (iranc’, iwreanc’,  iwrenc’)_ “their”
-
-<b>Possessive personal pronouns:</b>
- * _իմոյ_/_imoy_ “of mine”, _իմոյ, իմում_/_imoy, imowm_ “to mine”, _զիմ_/_zim_ “mine”, _յիմմէ_/_yimmē_ “from mine”, _իմով_/_imov_ “with mine”, _յիմոց_/_yimoc’_ “from those of mine”, _իմովք_/_imovk’_ “with those of mine”
- * _քոյին_/_k’oyin_ “of yours”, _ի քումէ_/_i k’owmē_ “from yours”, _ի քուոց_/_i k’owoc’_ “from those of yours” (pl.)
- * _իւրոյ_/_iwroy_ “of his/hers/its”, _իւրում_/_iwrowm_ “to his/hers/its”, _զիւր_/_ziwr_ “his/hers/its”, _ի յիւրոյն_/_i yiwroyn_ “from his/hers/its”, _իւրով_/_iwrov_ “with his/hers/its”, _իւրոց_/_iwroc’_ “to theirs”, _յիւրոց_/_yiwroc’_ “from theirs”, _իւրովք_/_iwrovk’_ “with theirs” 
- * _մերոյ_/_meroy_ “of ours” _մերում_/_merowm_ “to ours” _ի մերմէ_/_i mermē_ “from ours” _մերով_/_merov_ “with ours” _ի ձերմէ_/_i jermē_ “from yours”, _ձերովք_/_jerovk’_ “with those of yours”
-
-  
 ### <a name="Int">`Int`</a>: interrogative pronoun, determiner or adverb
 
 Note that interrogative determiners can be used as exclamatives with exclamation mark or stress (see below).
