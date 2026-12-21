@@ -77,7 +77,7 @@ The deictic root is _-ca-_.
 
 #### Examples
 
-* _<b>ica</b> liGeladi ipegitegi._ “Her/his house is near him.” <!-- ped-gramm-11 -->
+* _<b>ica</b> liGeladi ipegitegi._ “Her/his house is near him.” <!-- ped-gramm-10 -->
 
 ## References
 
