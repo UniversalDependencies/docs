@@ -17,14 +17,17 @@ Pāli is an Indo-Aryan language, widely studied as the scriptural and liturgical
 
 ## Sentence Segmentation
 
-While we strip out punctuation in our `# text` rows, we do recommend using any punctuation in your source to help segment into sentences.  In the Pāli Text Society and Mahāsaṅgīti editions, you should generally use both semicolons (`;`) and periods (`.`) to split sentences.  However, be aware that Pāli verses may sometimes use semicolons to mark *pāda* "line" boundaries which are not semantic, and many times they separate sentences with commas as well. So, unfortunately, you must always segment sentences by syntax rather than relying on your chosen edition's punctuation.
+Prefer short, syntactically valid sentences over run-ons wherever grammatically possible.
 
-Prefer small, syntactically valid sentences over run-ons wherever grammatically possible.
+While we strip out punctuation in our `# text` rows, we do recommend using the punctuation in your source to help with sentence segmentation.
+
+In the Pāli Text Society and Mahāsaṅgīti editions, you should generally use both semicolons (`;`) and periods (`.`) as sentence boundaries, except in verse where semicolons often mark *pāda* boundaries.
+These editions also frequently separate sentences with commas and sometime even miss the mark entirely, so we cannot programatically rely on published punctuation but segment each sentence by hand based on the syntax.
 
 ## Tokenization and Word Segmentation
 
 * Words are generally delimited by spaces.
-* Compounds are split and sandhi undone as it is the custom in Sanskritic linguistics.
+* Productive compounds are split and sandhi undone as is the custom in Sanskritic linguistics.
 * Compounds receive multiword token (MWT) ranges (e.g. `10-12`) and should get the appropriate [compound]() relation subtype. Only proper Pāli compounds get MWTs. We treat attached particles (like "-ti" and "-pi") as sandhi and not as a MWT. Note that we don't use the `Compound=Yes` feature and rely on the MWT and `compound` deprel to mark compound words.
 * Sandhi should be marked with a `SpaceAfter=No` in the earlier token's `MISC` and do not get a range id.
 * Multitoken words (e.g. words with spaces inside them) are generally not used. Parts of a multitoken name (e.g. "Saccaka Nigaṇṭhāputta") should get the [flat:name]() dependency relation.
@@ -73,7 +76,8 @@ The following particles get the `PART` `UPOS`:
 
 #### Numbers
 
-*aḍḍha-* is a `NOUN` in numerical compounds with ordinal `ADJ` heads and *sahassa* / *sata* are considered `NOUN`s when the counted substantive either prefixes them (e.g. *jātisahassaṃ*, "a thousand births") or is a genitive complement (e.g. *accharānaṃ satāni*, "hundreds of nymphs").
+*aḍḍha-* in numerical compounds is a `NOUN` with its head an ordinal `ADJ`.
+*sahassa* / *sata* are considered `NOUN`s when the counted substantive either prefixes them (e.g. *jātisahassaṃ*, "a thousand births") or is a genitive complement (e.g. *accharānaṃ satāni*, "hundreds of nymphs").
 
 For an example combining both, "1250 monks" in Pāli is typically worded as "*aḍḍhateḷasāni bhikkhusatāni*," lit. "monk-hundreds with a half thirteenth".
 This would be analyzed as two MWTs as follows:
