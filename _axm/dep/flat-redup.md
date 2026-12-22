@@ -5,7 +5,7 @@ shortdef: 'reduplication'
 udver: '2'
 ---
 
-This relation is used generally for reduplicating constructions in Middle Armenian. We consider the case of a reduplication only when the same word is repeated in a sequence, all of the repetitions having the same function and head in the clause, often with no other words belonging to other phrases intervening. This allows for intermediate elements like conjunctions, adpositions, punctuation or the reduplicated elements' own dependents.
+This relation is used generally for reduplicating constructions in Middle Armenian. We consider the case of a reduplication only when the same word, either in an identical or a phonologically modified form, is repeated in a sequence, all of the repetitions having the same function and head in the clause, often with no other words belonging to other phrases intervening. This allows for intermediate elements like conjunctions, adpositions, punctuation or the reduplicated elements' own dependents.
 Reduplication is a common process especially for [adverbs](ADV) and [adjectives](ADJ), but it is also used for reduplicated [noun](NOUN) and [verb](VERB) forms. They can have additional feature of [Echo]().
 
 ~~~ conllu
@@ -28,7 +28,7 @@ Reduplication is a common process especially for [adverbs](ADV) and [adjectives]
 ~~~ conllu
 # visual-style 1 2 flat:redup color:blue
 1	Բուռն	բուռ	NOUN	_	Animacy=Nhum|Case=Nom|Definite=Def|Number=Sing	3	obl	_	_
-2	բուռն	բուռն	NOUN	_	Animacy=Nhum|Case=Nom|Definite=Ind|Number=Sing	1	flat:redup	_	_
+2	բուռն	բուռ	NOUN	_	Animacy=Nhum|Case=Nom|Definite=Def|Number=Sing	1	flat:redup	_	_
 3	ձգէ	ձգել	VERB	_	Aspect=Prosp|Mood=Imp|Number=Sing|Person=2|Subcat=Tran|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
 4	,	,	PUNCT	_	_	6	punct	_	_
 5	որ	որ	SCONJ	_	_	6	mark	_	_
