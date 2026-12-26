@@ -26,4 +26,16 @@ compound:dv(maraṇa, jāti-)
 compound:dv(and-death, aging)
 compound:dv(and-death, birth)
 ~~~
+
+We also use `compound:dv` for additive numerical compounds:
+
+~~~ sdparse
+dvā-/NUM cattālīsā/NUM \n two-and forty
+
+compound:dv(cattālīsā, dvā-)
+compound:dv(forty, two-and)
+~~~
+
+Note, however, that we do not split the lexicalized teens 11–18.
+
 <!-- Interlanguage links updated Út 10. listopadu 2026, 22:38:30 CET -->
