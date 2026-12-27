@@ -76,20 +76,20 @@ The following particles get the `PART` `UPOS`:
 
 #### Numbers
 
-*aḍḍha-* in numerical compounds is a `NOUN` with its head an ordinal `ADJ`.
+*aḍḍha-* is a `NOUN` in numerical compounds, analyzed as bahuvrīhis with an ordinal head.
 *sahassa* / *sata* are considered `NOUN`s when the counted substantive either prefixes them (e.g. *jātisahassaṃ*, "a thousand births") or is a genitive complement (e.g. *accharānaṃ satāni*, "hundreds of nymphs").
 
 For an example combining both, "1250 monks" in Pāli is typically worded as "*aḍḍhateḷasāni bhikkhusatāni*," lit. "monk-hundreds with a half thirteenth".
 This would be analyzed as two MWTs as follows:
 
 ~~~ sdparse
-aḍḍha-/NOUN teḷasāni/ADJ[NumType=Ord] bhikkhu-/NOUN satāni/NOUN[NumType=Card] \n half thirteenth monk hundreds
+aḍḍha-/NOUN teḷasāni/NOUN[Bahuvrihi=Yes|NumType=Ord] bhikkhu-/NOUN satāni/NOUN[NumType=Card] \n half thirteenth monk hundreds
 
-compound:tp(teḷasāni, aḍḍha-)
-amod(satāni, teḷasāni)
+compound:kd(teḷasāni, aḍḍha-)
+nmod:bahuv(satāni, teḷasāni)
 compound:tp(satāni, bhikkhu-)
-compound:tp(thirteenth, half)
-amod(hundreds, thirteenth)
+compound:kd(thirteenth, half)
+nmod:bahuv(hundreds, thirteenth)
 compound:tp(hundreds, monk)
 ~~~
 
