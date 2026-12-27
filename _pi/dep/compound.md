@@ -16,9 +16,9 @@ Because the last part of the compound is inflected, we treat that part as the he
   * [compound:dv]() — *dvandva* (a coordinative relation)
   * [compound:kd]() — *karmadhāraya* (an adjectival relation)
   * [compound:tp]() — *tatpuruṣa* (a case relation)
-  * [compound:na]() - *nañtatpuruṣa* (a negative relation; exclusively for *na-*)
-  * [compound:bv]() - *bahuvrīhi* (exclusively for *sa-* and *nir-*; for external bahuvrīhi relations, see [nmod-bahuv](./nmod-bahuv.html))
-  * [compound:av]() — *avyayībhāva* (a preposition for a compound used adverbially, e.g. *anu-*)
+  * [compound:na]() — *nañtatpuruṣa* (a negative relation; exclusively for *na-*/*a-*)
+  * [compound:bv]() — *bahuvrīhi* (exclusively for *sa-* and *nir-*; for external bahuvrīhi relations, see [nmod:bahuv](./nmod-bahuv.html))
+  * [compound:av]() — *avyayībhāva* (a prefix for a compound used adverbially, e.g. *anu-*)
 
 Compounds should always be annotated with a token range (e.g. `10-12`). The `compound` relations should only be used for such tokens. Sandhi should not be treated as a token range but should be treated instead as two separate tokens with the first token getting `SpaceAfter=No` to mark the lack of a space after it. Pāli UD expresses the difference between sandhi and compounds in this way.
 

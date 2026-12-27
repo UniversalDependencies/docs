@@ -22,7 +22,7 @@ Prefer short, syntactically valid sentences over run-ons wherever grammatically 
 While we strip out punctuation in our `# text` rows, we do recommend using the punctuation in your source to help with sentence segmentation.
 
 In the Pāli Text Society and Mahāsaṅgīti editions, you should generally use both semicolons (`;`) and periods (`.`) as sentence boundaries, except in verse where semicolons often mark *pāda* boundaries.
-These editions also frequently separate sentences with commas and sometime even miss the mark entirely, so we cannot programatically rely on published punctuation but segment each sentence by hand based on the syntax.
+These editions also frequently separate sentences with commas and sometimes even miss the mark entirely, so we cannot programmatically rely on published punctuation but segment each sentence by hand based on the syntax.
 
 ## Tokenization and Word Segmentation
 
@@ -76,10 +76,20 @@ The following particles get the `PART` `UPOS`:
 
 #### Numbers
 
-- *aḍḍha-* is a `NOUN` in numerical compounds analyzed as bahuvrīhis with an ordinal head.
-- *sahassa* / *sata* are considered `NOUN`s when the count noun either prefixes them (e.g. *jātisahassaṃ*, "a thousand births") or is a genitive complement (e.g. *accharānaṃ satāni*, "hundreds of nymphs").
+~~~ sdparse
+pañca-/NUM satā/NUM bhikkhū/NOUN \n five hundred monks
 
-For an example combining both, "1250 monks" in Pāli is typically worded as "*aḍḍhateḷasāni bhikkhusatāni*," lit. "monk-hundreds with a half thirteenth".
+compound:dg(satā, pañca-)
+nummod(bhikkhū, satā)
+compound:dg(hundred, five)
+nummod(monks, hundred)
+~~~
+
+- When used attributively, *sahassa* / *sata* are `NUM`s as you'd expect.
+- However, *sahassa* / *sata* are considered `NOUN`s when the count noun either prefixes them (e.g. *jātisahassaṃ*, "a thousand births") or is a genitive complement (e.g. *accharānaṃ satāni*, "hundreds of nymphs").
+- *aḍḍha-* is a `NOUN` in numerical compounds analyzed as bahuvrīhis with an ordinal head.
+
+For an example combining the above, "1250 monks" in Pāli is typically worded as *aḍḍhateḷasāni bhikkhusatāni* (literally, "monk-hundreds with a half thirteenth").
 This would be analyzed as two MWTs as follows:
 
 ~~~ sdparse
@@ -93,16 +103,7 @@ nmod:bahuv(hundreds, thirteenth)
 compound:tp(hundreds, monk)
 ~~~
 
-- When used attributively, *sahassa* / *sata* are `NUM`s as you'd expect:
 
-~~~ sdparse
-pañca-/NUM satā/NUM bhikkhū/NOUN \n five hundred monks
-
-compound:dg(satā, pañca-)
-nummod(bhikkhū, satā)
-compound:dg(hundred, five)
-nummod(monks, hundred)
-~~~
 
 ### Lemmatization
 
@@ -202,6 +203,9 @@ Relative clauses with *ya-* take `acl:relcl`.
 We have two subtypes of the `obl` relation:
 * [obl:agent]()
 * [obl:goal]()
+
+And one of `nmod`:
+* [nmod:bahuv]()
 
 We do not (at the moment) use enhanced dependency graphs, so DEPS should always be `_`.
 

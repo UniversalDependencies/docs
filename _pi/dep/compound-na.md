@@ -9,7 +9,7 @@ Nañtatpuruṣa compounds are complex compounds whose first member is the negati
 
 ## When not to use `compound:na`
 
-Words that would only be compounds because they are *na-* negated should **not** be treated as compounds. 
+Words that would only be compounds because they are *na-* negated should **not** be treated as compounds.
 
 If the *na-* is in "n'" form (such as on a verb like "*nānubhava*" = "doesn't accomplish"), that should be treated as simple *sandhi*.
 
