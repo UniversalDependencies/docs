@@ -5,9 +5,9 @@ shortdef: 'a nominal bahuvrīhi modifier'
 udver: '2'
 ---
 
-A bahuvrīhi is a nominal compound describing the referent through what it possesses.
+A bahuvrīhi is a nominal compound describing the referent as one who possesses it.
 
-For example, *katapuññaṃ kumāraṃ* "the prince [endowed with] merit"
+For example, *kata**puññaṃ** kumāraṃ* means "the prince [endowed with] **merit**":
 
 ~~~ sdparse
 kata-/VERB puññaṃ/NOUN[Bahuvrihi=Yes] kumāraṃ/NOUN \n made merit prince

@@ -1,7 +1,7 @@
 ---
 layout: relation
 title: 'compound:bv'
-shortdef: 'bahuvrīhi compound'
+shortdef: 'bahuvrīhi compound prefix'
 udver: '2'
 ---
 
@@ -33,13 +33,13 @@ compound:bv(livelihood, without)
 compound:kd(livelihood, dependent)
 ~~~
 
-We **only** use the `compound:bv` relation in split (MWT) bahuvrīhi compounds and **only** on the prefixes ***sa-*** (with) and ***nir-*** (without).
+We **only** use the `compound:bv` relation in split (MWT) bahuvrīhi compounds on the prefixes ***sa-*** (with) and ***nir-*** (without).
 Other prefixes, such as *bahu-* (many) or *vigata-* (gone), are not directly in a bahuvrīhi relationship with their head.
 
-For example, take the sentence *Ariyasāvako āgataphalo* ("The noble disciple has arrived at the fruit."):
+For example, take the sentence *Ariyasāvako āgataphalo* ("The noble disciple [has] the fruit of arrival."):
 
 ~~~ sdparse
-Ariya-/ADJ sāvako/NOUN āgata-/VERB phalo/NOUN[Bahuvrihi=Yes] \n noble disciple arrived-at fruit
+Ariya-/ADJ sāvako/NOUN āgata-/VERB phalo/NOUN[Bahuvrihi=Yes] \n noble disciple arrived fruit
 
 compound:kd(sāvako, Ariya-)
 nsubj(phalo, sāvako)
@@ -47,13 +47,13 @@ compound:kd(phalo, āgata-)
 
 compound:kd(disciple, noble)
 nsubj(fruit, disciple)
-compound:kd(fruit, arrived-at)
+compound:kd(fruit, arrived)
 ~~~
 
-In this sentence, the relationship between *āgata* and *phalo* is descriptive ([`compound:kd`](../dep/compound-kd.html)) just as the relationship between *Ariya* and *sāvako* is.
-That *āgataphalo* is bahuvrīhi is a feature of its use, not of its prefix's relationship to its head.
+In this sentence, the relationship between *āgata* and *phalo* is descriptive ([`compound:kd`](../dep/compound-kd.html)) just as the relationship between *ariya* and *sāvako* is.
+*Āgataphalo* is bahuvrīhi because of its use, not its prefix, so the prefix does not receive the `compound:bv` deprel.
 
-As we can see in the above sentence, the `nmod:bahuv` deprel cannot always mark a compound as bahuvrīhi.
+As the above sentence shows, the `nmod:bahuv` deprel also cannot always mark a compound as bahuvrīhi.
 This is why we always place [the `Bahuvrihi=Yes` feature](../feat/Bahuvrihi.html) on the head of the compound.
 That feature alone is the canonical marker of whether a compound should be read as a bahuvrīhi.
 

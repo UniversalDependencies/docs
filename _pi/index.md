@@ -76,8 +76,8 @@ The following particles get the `PART` `UPOS`:
 
 #### Numbers
 
-*aḍḍha-* is a `NOUN` in numerical compounds, analyzed as bahuvrīhis with an ordinal head.
-*sahassa* / *sata* are considered `NOUN`s when the counted substantive either prefixes them (e.g. *jātisahassaṃ*, "a thousand births") or is a genitive complement (e.g. *accharānaṃ satāni*, "hundreds of nymphs").
+- *aḍḍha-* is a `NOUN` in numerical compounds analyzed as bahuvrīhis with an ordinal head.
+- *sahassa* / *sata* are considered `NOUN`s when the count noun either prefixes them (e.g. *jātisahassaṃ*, "a thousand births") or is a genitive complement (e.g. *accharānaṃ satāni*, "hundreds of nymphs").
 
 For an example combining both, "1250 monks" in Pāli is typically worded as "*aḍḍhateḷasāni bhikkhusatāni*," lit. "monk-hundreds with a half thirteenth".
 This would be analyzed as two MWTs as follows:
@@ -93,7 +93,7 @@ nmod:bahuv(hundreds, thirteenth)
 compound:tp(hundreds, monk)
 ~~~
 
-When used attributively, *sahassa* / *sata* are `NUM`s as you'd expect:
+- When used attributively, *sahassa* / *sata* are `NUM`s as you'd expect:
 
 ~~~ sdparse
 pañca-/NUM satā/NUM bhikkhū/NOUN \n five hundred monks
@@ -161,6 +161,8 @@ Declined, non-final compound members like *manasi* ("in mind") in *manasikāra* 
 Nouns in Pāli have `Case`, `Gender`, and `Number`.
 
 We use `Case=Dat` for the "possessive dative" construction: _**Tassa** tayo puttā atthi_, "**For him** there are three sons." = "He has three sons." or _Na **me** ācariyo atthi_, "There is no teacher **for me**." = "I have no teacher."
+
+The heads of bahuvrīhi compounds receive the custom [`Bahuvrihi=Yes`](./feat/Bahuvrihi.html) feature.
 
 #### Verbs
 
