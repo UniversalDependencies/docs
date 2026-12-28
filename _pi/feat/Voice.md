@@ -126,13 +126,13 @@ Finite verbs and participles not tagged with any other `Voice` receive `Act` to 
   - When <b>going</b>, one understands “I am going.”
 
 
-## Notes on Specific VerbForms
+---
 
 To illustrate the above rules, here are some tables showing the appropriate `Voice` values to use for different forms of the verb *√kar* ("to do").
 
 Purely theoretical forms of *√kar* not attested in the Pāli Canon but included here for illustrative purposes are marked with a superscript asterisk <sup>\*</sup>.
 
-### <span id="fins">Finite Verbs</span>
+## <span id="fins">Voice on Finite Verbs</span>
 
 Finite verbs (`VerbForm=Fin`) can combine all three `Voice` axes. Because `Act` is only assigned when no other `Voice` is present, *parassapada* endings are left unmarked whenever `Cau`, `CauCau`, or `Pass` are tagged.
 
@@ -147,7 +147,7 @@ Example paradigm using *√kar* ("to do", 3rd sg. present):
 | **Double Causative** | ***No*** | *kārāpeti* (`Voice=CauCau`) | <sup>\*</sup>*kārāpayate* (`Voice=CauCau,Mid`) |
 | **Double Causative** | ***Yes*** | <sup>\*</sup>*kārāpīyati* (`Voice=CauCau,Pass`) | <sup>\*</sup>*kārāpīyate* (`Voice=CauCau,Mid,Pass`) |
 
-### <span id="parts">Participles</span>
+## <span id="parts">Voice on Participles</span>
 
 #### Present Participles
 
@@ -175,7 +175,7 @@ Adjectives in *-tāvī* / *-tavant* such as *vusitavā* ("has lived") or *bhutt�
 | **Past Active Participle (*-tavant* / *-tāvī*)** | *katāvī* (`Voice=Act`) | *<sup>\*</sup>kāritavant* (`Voice=Cau`) | <sup>\*</sup>*kārāpitavant* (`Voice=CauCau`) |
 | **Future Passive Participle (*-tabba* / *-anīya*)** | *kātabba* (`Voice=Pass`) | *kāretabba* (`Voice=Cau,Pass`) | *kārāpetabba* (`Voice=CauCau,Pass`) |
 
-### <span id="nonfins">Infinitives and Absolutives</span>
+## <span id="nonfins">Voice on Infinitives and Absolutives</span>
 
 Infinitives (`VerbForm=Inf`) and absolutives (`VerbForm=Conv`) never take `Act` or `Mid`. When a form has neither a causative nor a passive stem, the `Voice` feature is omitted (`_`).
 
