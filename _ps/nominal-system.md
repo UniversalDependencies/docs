@@ -61,9 +61,9 @@ udver: '2'
 * most of masculine nominals undergo a vowel change in the stem
   * some do not undergo a vowel change
   * some lose the stem vowel
-  * some change the stem vowel to -ا- -â- in the O-SG and D-PL and to -a- in O-PL
+  * some change the stem vowel to -ا- _-â-_ in the O-SG and D-PL and to _-a-_ in O-PL
 * no feminine nominals undergo a vowel change
-  * the stem form of feminine adjectives corresponds to the masculine form in O-PL (with -a-)
+  * the stem form of feminine adjectives corresponds to the masculine form in O-PL (with _-a-_)
 
 <table class="typeindex" border="1">
 <tr>
@@ -123,11 +123,13 @@ udver: '2'
 
 * only nouns (typically masculine)
 * main type for masculine nouns
-* the plural suffix ونه- -úna is used for inanimate masculine nouns
-* the plural suffix ان- -ấn is typically used for animate masculine nouns
-* short form of the plural !!!
+* the plural suffix ونه- _-úna_ is typically used for inanimate masculine nouns
+* the plural suffix ان- _-ấn_ is typically used for animate masculine nouns
 
 #### Type 2.1 (ending in consonant)
+
+* after numeral or quantifier, some nouns use the ending  ه- _-a_ instead of ونه- _-úna_
+* after numeral or quantifier, some nouns may use the ending  و- _-o_ instead of انو- _-ấno_ or ونو- _-úno_
 
 <table class="typeindex" border="1">
 <tr>
@@ -184,11 +186,9 @@ udver: '2'
 
 #### Type 2.3 (ending in other vowel than -ë)
 
-* ending ان- -ấn used for masculine nouns (even inanimate)
-* endings وې- -we or انې- -ấne used for feminine nouns
-* an auxiliary consonant is inserted before the ending ان- -ấn / انې- -ấne (not وې- -we)
-  * consonant -ګ- -g- if the noun ends in و- -ú, و- -ó, ا- -ấ
-  * consonant -ي- -y- if the noun ends in ي- -í, ې- -é
+* ending ان- _-ấn_ used for masculine nouns (even inanimate)
+* endings وې- _-we_ or انې- _-ấne_ used for feminine nouns
+* an auxiliary consonant -ګ- _-g-_ or -ي- _-y-_ is inserted before the ending ان- _-ấn_ / انې- _-ấne_ (not وې- _-we_)
 
 <table class="typeindex" border="1">
 <tr>
@@ -207,19 +207,19 @@ udver: '2'
 </tr>
 <tr>
   <td align="middle"><b>Direct</b></td>
-  <td align="middle" style="background-color:lightgray">*<br/>*</td>
-  <td align="middle" style="background-color:yellow">ګان | *-یان-* <br/>*-yấn | *-gấn</td>
+  <td align="middle" style="background-color:lightgray">-<br/>-</td>
+  <td align="middle" style="background-color:yellow">ګان | -یان- <br/>-yấn | -gấn</td>
   <td/>
-  <td align="middle" style="background-color:lightgray">*<br/>*</td>
-  <td align="middle" style="background-color:yellow">ګانې | *-یانې / *-وې-*<br/>*-we  /  *-yấne | *-gấne</td>
+  <td align="middle" style="background-color:lightgray">-<br/>-</td>
+  <td align="middle" style="background-color:yellow">ګانې | -یانې / -وې-<br/>*-we  /  -yấne | -gấne</td>
 </tr>
 <tr>
   <td align="middle"><b>Oblique</b></td>
-  <td align="middle" style="background-color:lightgray">*<br/>*</td>
-  <td align="middle" style="background-color:lightgreen">ګانو | *-یانو-* <br/>*-yấno | *-gấno</td>
+  <td align="middle" style="background-color:lightgray">-<br/>-</td>
+  <td align="middle" style="background-color:lightgreen">ګانو | -یانو- <br/>-yấno | -gấno</td>
   <td/>
-  <td align="middle" style="background-color:lightgray">*<br/>*</td>
-  <td align="middle" style="background-color:lightgreen">ګانو | *-یانو / *-وو-*<br/>*-wo  /  *-yấno | *-gấno</td>
+  <td align="middle" style="background-color:lightgray">-<br/>-</td>
+  <td align="middle" style="background-color:lightgreen">ګانو | -یانو / -وو-<br/>-wo  /  -yấno | -gấno</td>
 </tr>
 </table>
 
@@ -312,7 +312,7 @@ udver: '2'
 #### Type 3.3 ("i"-type)
 
 * only for abstract feminine nouns
-* similar to feminine nouns of type 3.2, but with the ending ي- -í in D-SG instead of ۍ- -ë́y
+* similar to feminine nouns of type 3.2, but with the ending ي- _-í_ in D-SG instead of ۍ- _-ë́y_
 
 <table class="typeindex" border="1">
 <tr>
