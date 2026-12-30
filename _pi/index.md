@@ -202,9 +202,12 @@ Since all the participles have `VERB` as their `UPOS`, they cannot be used as `a
 
 Relative clauses with *ya-* take `acl:relcl`.
 
-We have two subtypes of the `obl` relation:
+We use five subtypes of the `obl` relation:
 * [obl:agent]()
 * [obl:goal]()
+* [obl:lmod]()
+* [obl:manner]()
+* [obl:tmod]()
 
 And one of `nmod`:
 * [nmod:bahuv]()
