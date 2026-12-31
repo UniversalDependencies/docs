@@ -154,7 +154,7 @@ For other pronouns and `DET`s with more straightforward stems, simply use the st
 
 Some forms in Pāli are ambiguous. For example, a feminine noun of the `-ā` class with a `-āya` suffix might be Singular Instrumental, Ablative, Genitive, Dative, or Locative! When `Case` can be inferred from context, feel free to mark only the semantically correct case.  If multiple parses are reasonable in a given context, list the plausible values in alphabetical order, separated by commas (e.g. if you have an *-āya* noun, and all but instrumental are reasonable parses, mark it `Case=Abl,Dat,Gen,Loc|Gender=Fem|Number=Sing`, though such cases should be exceedingly rare).
 
-Non-final members of compounds don't get any features apart from numbers (e.g. *ekanavuti*, "ninety one") which get `NumType`, pronouns (e.g. *aññamaññaṃ*, "one-another") which need a `PronType` (and `Person` for e.g. *mamaṅkārā*="my-making"), *na* which gets `Polarity=Neg`, and participles, which keep their verbal features (`Tense`, `VerbForm`, and `Voice`).
+Non-final members of compounds don't get any features apart from numbers (e.g. *ekanavuti*, "ninety one") which get `NumType`, pronouns (e.g. *aññamaññaṃ*, "one-another") which need a `PronType` (and `Person` for e.g. *mamaṅkārā*="my-making"), negative prefixes which get `Polarity=Neg`, and participles, which keep their verbal features (`Tense`, `VerbForm`, and `Voice`).
 Declined, non-final compound members like *manasi* ("in mind") in *manasikāra* (lit. "making-in-mind", "observing") indicate that this is lexicalized (etymological) and not a true compound and thus shouldn't get a multiword token at all.
 
 #### Nouns
@@ -171,7 +171,9 @@ See [the Voice page](feat/Voice.html) for details on how to annotate Voice featu
 
 ##### Finite Verbs
 
-Finite verbs have the `VerbForm=Fin` along with `Mood`, `Tense`, `Person`, `Number`, and [`Voice`](feat/Voice.html#fins).
+Finite verbs have the `VerbForm=Fin` along with `Mood`, `Person`, `Number`, and [`Voice`](feat/Voice.html#fins).
+
+Indicative verbs also get `Tense`.
 
 ##### Absolutives
 
@@ -186,7 +188,7 @@ Infinitives in Pāli end in *-tuṃ*. They are noted with `VerbForm=Inf` and are
 Participles in Pāli are `VERB`s with the following `FEATS`: 
 * `VerbForm=Part`
 * Full nominal agreement features (`Case`, `Gender`, `Number`)
-* [Voice](feat/Voice.html#parts)
+* [`Voice`](feat/Voice.html#parts) and `Tense`
 
 
 ##### Injunctives
