@@ -19,9 +19,7 @@ For adjectives, you may simply use `advmod` directly:
 ~~~ sdparse
 yathā-/ADV vuḍḍhaṃ/ADJ abhivādanaṃ/NOUN karissāma/VERB \n according-to senior[ity] bowing we-will-observe
 
-compound:av(vuḍḍhaṃ, Yathā-)
+compound:av(vuḍḍhaṃ, yathā-)
 advmod(karissāma, vuḍḍhaṃ)
 obj(karissāma, abhivādanaṃ)
 ~~~
-
-<!-- Interlanguage links updated Út 10. listopadu 2026, 22:39:05 CET -->

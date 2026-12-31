@@ -17,7 +17,7 @@ obl:goal(okkami, mātukucchiṃ)
 obl:goal(descended-into, mother's-womb)
 ~~~
 
-Note that some avyayībhāva compounds express destination and get `obl:goal`:
+Note that some avyayībhāva compounds express direction and thus also get `obl:goal`:
 
 ~~~ sdparse
 Na puppha- gandho paṭi- vātam eti \n Not flower scent against wind goes
