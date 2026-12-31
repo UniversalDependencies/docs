@@ -5,9 +5,10 @@ shortdef: 'oblique argument expressing the goal'
 udver: '2'
 ---
 
-Used for a noun expressing the target or the direction of a movement.
+Used for an accusative expressing the target or the direction of a movement.
 
-Note that datives of purpose get simply `obl` and **not** `obl:goal`.
+Note that datives of purpose get simply `obl` and **not** `obl:goal`
+and that spacial locatives receive `obl:lmod`.
 
 ~~~ sdparse
 bodhisatto mātukucchiṃ okkami \n Bodisattva mother's-womb descended-into
